@@ -114,6 +114,23 @@ def wa_link(phone):
         p = "213" + p[1:]
     return "https://wa.me/" + p
 
+# ---- segments recommended as most likely to accept (see RANKING) ----
+RECOMMENDED = {
+    "dentist", "clinic", "doctors", "doctor", "physiotherapist", "optometrist",
+    "laboratory", "veterinary", "veterinarian", "rehabilitation", "sample_collection",
+    "hotel", "guest_house", "motel", "hostel", "chalet", "camp_site", "caravan_site",
+    "architect", "lawyer", "estate_agent", "notary", "surveyor", "accountant",
+    "driving_school", "language_school",
+    "hardware", "doityourself", "furniture", "electronics", "kitchen",
+    "bathroom_furnishing", "tiles", "paint", "electrical", "plumbing",
+    "building_materials", "doors", "windows", "flooring", "interior_decoration",
+    "optician", "medical_supply", "spa", "fitness_centre", "kindergarten",
+    "music_school", "sports_centre", "glaziery", "upholsterer", "locksmith",
+}
+
+for r in prospects:
+    r["rec"] = r["type"] in RECOMMENDED
+
 # ---- the actionable list: contactable prospects (phone or facebook) ----
 actionable = [r for r in prospects if r["phone"] or r["facebook"]]
 actionable.sort(key=lambda r: (r["tier"] != "A", r["tier"] != "B", -r["score"], r["city"], r["name"]))
@@ -149,7 +166,7 @@ for r in actionable:
     links.append('<a class="mini" href="https://www.facebook.com/search/pages/?q=%s" target="_blank" rel="noopener" title="Chercher sur Facebook">FB</a>' % esc(fq))
 
     TR.append(
-        '<tr data-group="%s" data-city="%s" data-hay="%s" data-key="%s"%s>'
+        '<tr data-group="%s" data-city="%s" data-hay="%s" data-key="%s"%s%s>'
         '<td class="tk"><input type="checkbox" class="chk" title="Deja un site web"></td>'
         '<td><span class="tier t%s">%s</span></td>'
         '<td class="nm">%s</td>'
@@ -162,6 +179,7 @@ for r in actionable:
             esc((r["name"] + " " + r["type"] + " " + r["group"] + " " + r["city"] + " " + r["addr"]).lower()),
             esc(r["city"] + "|" + r["name"]),
             ' data-site="1"' if r.get("domain_hint") else '',
+            ' data-rec="1"' if r.get("rec") else '',
             esc(r["tier"]), esc(r["tier"]),
             esc(r["name"]), esc(r["type"]), esc(r["group"]),
             " ".join(links) or '<span class="muted">-</span>',
@@ -256,6 +274,9 @@ HTML = """<!DOCTYPE html>
     <label class="chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:12.5px">
       <input type="checkbox" id="hide" style="width:auto"> masquer les "deja un site"
     </label>
+    <label class="chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:12.5px;font-weight:700;color:#1954b3">
+      <input type="checkbox" id="rec" style="width:auto"> recommandes seulement (dentistes, cliniques, hotels, architectes, avocats, auto-ecoles, quincailleries…)
+    </label>
   </div>
 
   <p class="cnt" id="cnt"></p>
@@ -276,13 +297,15 @@ __ROWS__
       tb=document.getElementById('tb'),cnt=document.getElementById('cnt');
   var rows=Array.prototype.slice.call(tb.rows);
   function apply(){
-    var term=(q.value||'').toLowerCase().trim(), g=grp.value, c=city.value, t=tier.value, n=0;
+    var term=(q.value||'').toLowerCase().trim(), g=grp.value, c=city.value, t=tier.value,
+        onlyRec = rec && rec.checked, n=0;
     rows.forEach(function(r){
       var ok=true;
       if(term && r.dataset.hay.indexOf(term)===-1) ok=false;
       if(g && r.dataset.group!==g) ok=false;
       if(c && r.dataset.city!==c) ok=false;
       if(t && r.dataset.tier!==t) ok=false;
+      if(onlyRec && !r.dataset.rec) ok=false;
       if(hide && hide.checked && r.classList.contains('has-site')) ok=false;
       r.style.display = ok ? '' : 'none';
       if(ok) n++;
@@ -309,6 +332,8 @@ __ROWS__
   });
   var hide = document.getElementById('hide');
   hide.addEventListener('change', apply);
+  var rec = document.getElementById('rec');
+  rec.addEventListener('change', apply);
 
   [q,grp,city,tier].forEach(function(el){ el.addEventListener('input',apply); el.addEventListener('change',apply); });
   paint(); apply();

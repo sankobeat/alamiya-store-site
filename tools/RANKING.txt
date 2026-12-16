@@ -1,0 +1,80 @@
+SEGMENT RANKING (tier A, contactable)
+
+type                   n    best   avg   
+guest_house            1    15     15.0  
+language_school        2    15     13.5  
+hotel                  24   15     12.8  
+dentist                25   15     12.2  
+doctors                75   15     10.3  
+architect              4    15     8.8   
+driving_school         2    14     14.0  
+lawyer                 7    14     13.0  
+clinic                 20   14     12.4  
+doityourself           3    13     12.3  
+veterinary             4    13     11.8  
+hardware               4    13     11.5  
+camp_site              3    13     11.3  
+furniture              7    13     11.0  
+estate_agent           5    13     8.6   
+trade                  2    13     0.5   
+fitness_centre         1    12     12.0  
+optician               5    12     11.8  
+electronics            12   12     7.8   
+hostel                 1    11     11.0  
+laboratory             2    11     10.5  
+kindergarten           2    10     10.0  
+motel                  1    10     10.0  
+insurance              1    10     10.0  
+sports_centre          4    10     9.0   
+dance                  3    10     9.0   
+electrician            1    9      9.0   
+hospital               3    9      8.3   
+school                 15   9      7.6   
+company                45   9      2.7   
+college                7    7      6.3   
+speech_therapist       1    6      6.0   
+employment_agency      1    6      6.0   
+notary                 1    -11    -11.0 
+
+TOP 40 LEADS by strength
+
+15 | doctors       | Cabinet de Podologie Sanhadji                  | +213 0541 000 447  | Alger
+15 | language_school | Casa School                                    | +213 549509179;+213 770505146 | Medea
+15 | architect     | Afakbet                                        | +213 0671222325    | Alger
+15 | dentist       | Cabinet dentaire Dr Ghazli                     | 0541621020         | Alger
+15 | dentist       | Docteur Benali Sofiane                         | +213 559 441 848   | Alger
+15 | dentist       | Docteur Ounteghar Mohamed                      | +213 557963529     | Alger
+15 | dentist       | Doctor DERAMCHI L                              | 021633529          | Alger
+15 | dentist       | Dr Hamza Benazzouz /Dr Beggah DENTISTE         | +213 666 364 135   | Alger
+15 | dentist       | Dr ZITOUNE                                     | +213558888773      | Alger
+15 | dentist       | Dr ouazene mounir                              | +213 542084192     | Alger
+15 | dentist       | شرشالي                                         | +213772990322      | Alger
+15 | dentist       | عيادة طب وتجميل الاسنان                        | 0550 73 66 26      | Alger
+15 | dentist       | مركز السويسري لزرع و تجميل الأسنان             | +963994 932 292    | Alger
+15 | guest_house   | Maison d'hôtes Zitouni                         | 0552295491         | Alger
+15 | hotel         | Hôtel familial                                 | +21323832222       | Alger
+15 | dentist       | Docteur Mekaouri                               | +213 696 585 858   | Medea
+15 | hotel         | Hôtel Sofitel فندق سوفيتل الجزائر              | +213 21 68 52 10   | Alger
+14 | architect     | Bureau d'etude d'architecture H.S Architectes  | 0661302295         | Alger
+14 | architect     | مكتب دراسات الهندسية و التخطيط ديار النور      | +213663100104      | Alger
+14 | clinic        | Clinique Chirurgicale Ibn Sina                 | 023951717          | Alger
+14 | clinic        | Clinique Lotus                                 | 023861788          | Alger
+14 | clinic        | laboratoire analyse médical                    | +21323835353       | Alger
+14 | clinic        | الطبيب بوعلام نيقرو                            | 023776281          | Alger
+14 | clinic        | مركز التشخيص الطبي للذاكرة                     | 021 79 78 33       | Alger
+14 | dentist       | Cabinet de santé bucco-dentaire                | 0555 25 83 25      | Alger
+14 | dentist       | Comptoir Médical Dentaire Vente Matériel et Pr | 0560037927         | Alger
+14 | dentist       | Dentiste salim                                 | 0776590701         | Alger
+14 | driving_school | Auto Moto Ecole Kabi                           | 0663836005         | Alger
+14 | driving_school | Auto-école Betouche                            | 0772 21 00 70      | Alger
+14 | lawyer        | Avocate                                        | +213791766315      | Alger
+14 | lawyer        | محضر قضائي                                     | 0779684680         | Alger
+14 | lawyer        | مكتب الاستاذ نايت عاشور بلال                   | +213661538336      | Alger
+14 | lawyer        | مكتب محاماة الأستاذة أحمد شاوش نسرين           | +213556063643      | Alger
+13 | trade         | ACH Expo                                       | 0551187006         | Alger
+13 | doctors       | Endocrinologue Diabétologue Dr. A. Elguecier   | +213 549457190;+213 667789095 | Medea
+13 | dentist       | Cabinet dentaire Dr. Halouane Abdelkader       | +213 795669229     | Medea
+13 | camp_site     | FPH EA                                         | 0213055980907      | Alger
+13 | clinic        | CLINIQUE Inaya                                 | 023 62 88 62       | Alger
+13 | clinic        | Dr ait belkacem                                | 023557451          | Alger
+13 | clinic        | مخبر التحاليل الطبية طرزالي                    | +213672490414      | Alger
