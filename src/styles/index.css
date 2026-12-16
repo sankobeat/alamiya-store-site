@@ -3,155 +3,148 @@
 @tailwind utilities;
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-    -webkit-text-size-adjust: 100%;
-  }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
   body {
-    @apply bg-slate-50 font-body text-slate-900 antialiased;
+    @apply bg-paper font-body text-ink-900 antialiased;
     line-height: 1.7;
   }
 
-  h1,
-  h2,
-  h3,
-  h4 {
-    @apply font-heading font-bold leading-tight text-slate-900;
-  }
+  h1, h2, h3, h4 { @apply font-heading font-bold leading-tight text-ink-900; }
 
-  :focus-visible {
-    @apply outline-none ring-[3px] ring-brand-500/50 ring-offset-2;
-  }
+  :focus-visible { @apply outline-none ring-[3px] ring-brand-500/50 ring-offset-2 ring-offset-paper; }
 
-  ::selection {
-    @apply bg-brand-100 text-brand-900;
-  }
+  ::selection { @apply bg-brand-200 text-ink-900; }
 }
 
 @layer components {
-  .container-page {
-    @apply mx-auto w-full max-w-container px-5;
-  }
+  .container-page { @apply mx-auto w-full max-w-container px-5; }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold
-           transition-all duration-200 ease-out;
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold
+           transition-all duration-150 ease-out;
   }
-
   .btn-primary {
-    @apply btn bg-brand-700 text-white shadow-card hover:-translate-y-0.5 hover:bg-brand-800 hover:shadow-lift;
+    @apply btn border-2 border-ink-900 bg-ink-900 text-paper shadow-slip-sm
+           hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-slip;
   }
-
   .btn-accent {
-    @apply btn bg-electric-400 text-brand-950 shadow-card hover:-translate-y-0.5 hover:bg-electric-500;
+    @apply btn border-2 border-ink-900 bg-electric-400 text-ink-900 shadow-slip-sm
+           hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-slip;
   }
-
   .btn-ghost {
-    @apply btn border border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-800;
+    @apply btn border-2 border-ink-900 bg-transparent text-ink-900
+           hover:bg-ink-900 hover:text-paper;
   }
 
+  /* A "catalogue slip" — flat paper card with a hard ink border + corner tick */
   .card {
-    @apply rounded-2xl border border-slate-200 bg-white shadow-card;
+    @apply relative border-2 border-ink-900 bg-white p-6;
   }
+  .slip { @apply relative border-2 border-ink-900 bg-white; }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-700;
+    @apply inline-flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-brand-700;
   }
 
-  .section {
-    @apply py-14 md:py-20;
-  }
+  .section { @apply py-14 md:py-20; }
+  .section-alt { @apply bg-paper-2; }
 
   .field {
-    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800
-           outline-none transition-colors placeholder:text-slate-400 focus:border-brand-500;
+    @apply w-full border-2 border-ink-900 bg-white px-4 py-3 text-sm text-ink-800
+           outline-none transition-colors placeholder:text-ink-300 focus:bg-brand-50;
   }
-
   .chip {
-    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition-colors;
+    @apply inline-flex items-center gap-1.5 border-2 border-ink-900 px-3 py-1.5 text-xs font-bold
+           transition-colors;
   }
+  .rule-label {
+    @apply flex items-center gap-3 text-[0.68rem] font-bold uppercase tracking-[0.22em] text-ink-400;
+  }
+  .rule-label::before { content: ""; @apply h-[2px] w-8 bg-ink-900; }
 }
 
-/* Grid / circuit-board style background for dark blue bands */
-.bg-circuit {
-  background-color: #0b1733;
+/* ---------- Paper grain + ink bands ---------- */
+.grain {
+  background-color: #f6f2ea;
   background-image:
-    linear-gradient(rgba(59, 130, 246, 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(59, 130, 246, 0.14) 1px, transparent 1px);
-  background-size: 44px 44px;
+    radial-gradient(rgba(21, 19, 15, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(21, 19, 15, 0.035) 1px, transparent 1px);
+  background-size: 22px 22px, 22px 22px;
+  background-position: 0 0, 11px 11px;
 }
 
-/* Soft blue glow */
-.glow-blue {
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.45), transparent 68%);
-  filter: blur(60px);
+.band-ink {
+  background-color: #15130f;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(246, 242, 234, 0.045) 0 2px,
+    transparent 2px 12px
+  );
 }
 
-.glow-yellow {
-  background: radial-gradient(circle, rgba(250, 204, 21, 0.35), transparent 68%);
-  filter: blur(60px);
+.band-brick {
+  background-color: #3d190c;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(246, 242, 234, 0.05) 0 1px,
+    transparent 1px 46px
+  );
 }
 
-/* Electric yellow accent bar */
-.bar-electric {
-  background: linear-gradient(to left, #1d4ed8, #3b82f6 45%, #facc15 100%);
+/* Diagonal caution stripes (used behind the hero badge / CTA) */
+.stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #15130f 0 14px,
+    #e8b23c 14px 28px
+  );
 }
 
-.no-scrollbar {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-
-/* ---- Brand marquee: infinite horizontal scroll ---- */
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.marquee {
+/* ---------- Product ticker (auto-moving, infinite) ---------- */
+.ticker-track {
   display: flex;
   width: max-content;
-  animation: marquee 38s linear infinite;
-}
-
-.marquee:hover {
-  animation-play-state: paused;
-}
-
-.marquee-mask {
-  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-  overflow: hidden;
-}
-
-/* ---- Carousel: horizontal snap scroller ---- */
-.carousel-track {
-  display: flex;
   gap: 1.25rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  padding-bottom: 0.75rem;
+  animation: ticker 46s linear infinite;
 }
 
-.carousel-track > * {
-  scroll-snap-align: start;
-  flex: 0 0 auto;
+.ticker-track.reverse { animation-direction: reverse; }
+.ticker-track.paused { animation-play-state: paused; }
+
+.ticker-viewport {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
 }
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- Brand strip ticker (slower) ---------- */
+.brand-track {
+  display: flex;
+  width: max-content;
+  gap: 2.5rem;
+  animation: ticker 34s linear infinite;
+}
+.brand-track:hover { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee {
-    animation: none;
-  }
-  .carousel-track {
-    scroll-behavior: auto;
-  }
+  .ticker-track, .brand-track { animation: none; }
 }
+
+/* Legacy utility names kept so older pages keep working, retuned to the new look */
+.bg-circuit { background-color: #15130f; }
+.glow-blue { background: radial-gradient(circle, rgba(232, 178, 60, 0.28), transparent 68%); filter: blur(70px); }
+.glow-yellow { background: radial-gradient(circle, rgba(200, 85, 31, 0.30), transparent 68%); filter: blur(70px); }
+.bar-electric { background: linear-gradient(to left, #c8551f, #e8b23c 60%, #15130f); }
+.marquee { display: flex; width: max-content; gap: 1rem; animation: ticker 34s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+.marquee-mask { overflow: hidden; mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); }
+.carousel-track { display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: 0.75rem; }
+.carousel-track > * { scroll-snap-align: start; flex: 0 0 auto; }
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

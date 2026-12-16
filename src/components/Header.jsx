@@ -3,15 +3,7 @@ import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
 import { useStore } from "../store/StoreContext";
 import {
-  IconMenu,
-  IconClose,
-  IconGlobe,
-  IconCart,
-  IconSearch,
-  IconPhone,
-  IconPin,
-  IconFacebook,
-  IconDashboard,
+  IconMenu, IconClose, IconGlobe, IconCart, IconSearch, IconPhone, IconPin, IconDashboard,
 } from "./Icons";
 
 const navItems = [
@@ -33,9 +25,7 @@ export default function Header({ onOpenCart }) {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
+    return () => { document.body.style.overflow = ""; };
   }, [open]);
 
   const submitSearch = (e) => {
@@ -45,56 +35,42 @@ export default function Header({ onOpenCart }) {
   };
 
   const linkClass = ({ isActive }) =>
-    "relative rounded-lg px-3 py-2 text-sm font-bold transition-colors " +
-    (isActive ? "text-brand-700" : "text-slate-600 hover:text-brand-700");
+    "relative px-3 py-2 text-[0.8rem] font-black uppercase tracking-[0.12em] transition-colors " +
+    (isActive ? "bg-ink-900 text-paper" : "text-ink-700 hover:text-brand-700");
 
   return (
     <header className="sticky top-0 z-50">
-      {/* Top utility bar */}
-      <div className="bg-brand-950 text-brand-100">
-        <div className="container-page flex h-9 items-center justify-between gap-4 text-[0.72rem]">
-          <div className="hidden items-center gap-5 sm:flex">
-            <span className="inline-flex items-center gap-1.5">
-              <IconPin className="h-3.5 w-3.5 text-brand-300" />
-              {t.meta.address}
-            </span>
-          </div>
-          <div className="flex items-center gap-4">
-            <a
-              href={`tel:+${t.meta.phoneRaw.replace(/\s/g, "")}`}
-              className="inline-flex items-center gap-1.5 font-bold text-electric-400 hover:text-electric-300"
-            >
-              <IconPhone className="h-3.5 w-3.5" />
-              <span dir="ltr">{t.meta.phone}</span>
-            </a>
-          </div>
+      <div className="bg-ink-900 text-paper">
+        <div className="container-page flex h-9 items-center justify-between gap-4 text-[0.7rem]">
+          <span className="hidden items-center gap-2 sm:inline-flex">
+            <IconPin className="h-3.5 w-3.5 text-electric-400" />
+            <span className="truncate">{t.meta.address}</span>
+          </span>
+          <a
+            href={`tel:+${t.meta.phoneRaw.replace(/\s/g, "")}`}
+            className="inline-flex items-center gap-1.5 font-black tracking-wide text-electric-400 hover:text-electric-300"
+          >
+            <IconPhone className="h-3.5 w-3.5" />
+            <span dir="ltr">{t.meta.phone}</span>
+          </a>
         </div>
       </div>
 
-      <div className="border-b border-slate-200 bg-white/95 backdrop-blur-md">
-        <div className="container-page flex h-[70px] items-center justify-between gap-4">
-          {/* Brand */}
-          <Link to="/" className="flex shrink-0 items-center gap-3" aria-label={t.meta.siteName}>
-            <span
-              className="grid h-11 w-11 place-items-center rounded-xl bg-brand-700 shadow-card"
-              aria-hidden="true"
-            >
-              <svg viewBox="0 0 24 24" className="h-6 w-6 text-electric-400" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8Z" />
-              </svg>
+      <div className="border-b-2 border-ink-900 bg-paper">
+        <div className="container-page flex h-[66px] items-center justify-between gap-3">
+          <Link to="/" className="flex shrink-0 items-center gap-2.5" aria-label={t.meta.siteName}>
+            <span className="grid h-10 w-10 place-items-center border-2 border-ink-900 bg-electric-400 font-heading text-lg font-black text-ink-900" aria-hidden="true">
+              ع
             </span>
             <span className="flex flex-col leading-none">
-              <span className="font-heading text-[1rem] font-bold text-slate-900">
-                {t.meta.shortName}
-              </span>
-              <span className="mt-1 hidden text-[0.66rem] font-semibold text-slate-400 lg:block">
-                {t.meta.tagline}
+              <span className="font-heading text-[0.98rem] font-black text-ink-900">{t.meta.shortName}</span>
+              <span className="mt-0.5 hidden text-[0.6rem] font-bold uppercase tracking-[0.18em] text-ink-400 lg:block">
+                {t.meta.category}
               </span>
             </span>
           </Link>
 
-          {/* Desktop nav */}
-          <nav className="hidden items-center gap-1 lg:flex" aria-label={t.nav.menu}>
+          <nav className="hidden items-center gap-0.5 lg:flex" aria-label={t.nav.menu}>
             {navItems.map((item) => (
               <NavLink key={item.to} to={item.to} className={linkClass} end={item.to === "/"}>
                 {t.nav[item.key]}
@@ -102,27 +78,25 @@ export default function Header({ onOpenCart }) {
             ))}
           </nav>
 
-          {/* Search (desktop) */}
-          <form onSubmit={submitSearch} className="hidden flex-1 md:flex md:max-w-xs" role="search">
+          <form onSubmit={submitSearch} className="hidden flex-1 md:flex md:max-w-[220px]" role="search">
             <div className="relative w-full">
-              <IconSearch className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <IconSearch className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-400" />
               <input
                 type="search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder={t.nav.search}
-                className="field ps-9 py-2.5"
+                className="field ps-9 py-2"
                 aria-label={t.nav.search}
               />
             </div>
           </form>
 
           <div className="flex items-center gap-2">
-            {/* Language */}
             <button
               type="button"
               onClick={toggleLang}
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-slate-700 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+              className="inline-flex items-center gap-1.5 border-2 border-ink-900 bg-white px-2.5 py-2 text-[0.68rem] font-black uppercase tracking-wide text-ink-900 transition-colors hover:bg-electric-400"
               aria-label={otherLangLabel}
               title={otherLangLabel}
             >
@@ -130,37 +104,34 @@ export default function Header({ onOpenCart }) {
               <span className="hidden sm:inline">{otherLangLabel}</span>
             </button>
 
-            {/* Admin link */}
             <Link
               to="/admin"
-              className="hidden h-10 w-10 place-items-center rounded-lg border border-slate-200 text-slate-600 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700 sm:grid"
+              className="hidden h-9 w-9 place-items-center border-2 border-ink-900 bg-white text-ink-900 transition-colors hover:bg-electric-400 sm:grid"
               aria-label={t.nav.admin}
               title={t.nav.admin}
             >
               <IconDashboard className="h-[18px] w-[18px]" />
             </Link>
 
-            {/* Cart */}
             <button
               type="button"
               onClick={onOpenCart}
-              className="relative inline-flex items-center gap-2 rounded-lg bg-brand-700 px-3.5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-brand-800"
+              className="relative inline-flex items-center gap-2 border-2 border-ink-900 bg-ink-900 px-3 py-2 text-[0.7rem] font-black uppercase tracking-wide text-paper transition-colors hover:bg-brand-600"
               aria-label={t.nav.cart}
             >
               <IconCart className="h-[18px] w-[18px]" />
               <span className="hidden sm:inline">{t.nav.cart}</span>
               {count > 0 && (
-                <span className="absolute -top-1.5 -end-1.5 grid h-5 min-w-5 place-items-center rounded-full bg-electric-400 px-1 text-[0.65rem] font-bold text-brand-950">
+                <span className="absolute -top-2 -end-2 grid h-5 min-w-5 place-items-center border-2 border-ink-900 bg-electric-400 px-1 text-[0.62rem] font-black text-ink-900">
                   {count}
                 </span>
               )}
             </button>
 
-            {/* Mobile menu */}
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
-              className="grid h-10 w-10 place-items-center rounded-lg border border-slate-200 text-slate-700 lg:hidden"
+              className="grid h-9 w-9 place-items-center border-2 border-ink-900 bg-white text-ink-900 lg:hidden"
               aria-label={open ? t.nav.close : t.nav.menu}
               aria-expanded={open}
             >
@@ -169,17 +140,16 @@ export default function Header({ onOpenCart }) {
           </div>
         </div>
 
-        {/* Mobile search */}
         <div className="container-page pb-3 md:hidden">
           <form onSubmit={submitSearch} role="search">
             <div className="relative w-full">
-              <IconSearch className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <IconSearch className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-400" />
               <input
                 type="search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder={t.nav.search}
-                className="field ps-9 py-2.5"
+                className="field ps-9 py-2"
                 aria-label={t.nav.search}
               />
             </div>
@@ -187,27 +157,23 @@ export default function Header({ onOpenCart }) {
         </div>
       </div>
 
-      {/* Mobile drawer */}
       {open && (
-        <div className="border-b border-slate-200 bg-white shadow-lift lg:hidden">
-          <nav className="container-page flex flex-col gap-1 py-4" aria-label={t.nav.menu}>
+        <div className="border-b-2 border-ink-900 bg-paper lg:hidden">
+          <nav className="container-page flex flex-col py-3" aria-label={t.nav.menu}>
             {navItems.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 end={item.to === "/"}
                 className={({ isActive }) =>
-                  "rounded-lg px-4 py-3 text-base font-bold transition-colors " +
-                  (isActive ? "bg-brand-50 text-brand-700" : "text-slate-700 hover:bg-slate-50")
+                  "border-b-2 border-ink-100 px-2 py-3 text-base font-black uppercase tracking-wide " +
+                  (isActive ? "text-brand-700" : "text-ink-700")
                 }
               >
                 {t.nav[item.key]}
               </NavLink>
             ))}
-            <Link
-              to="/admin"
-              className="rounded-lg px-4 py-3 text-base font-bold text-brand-700 hover:bg-brand-50"
-            >
+            <Link to="/admin" className="px-2 py-3 text-base font-black uppercase tracking-wide text-brand-700">
               {t.nav.admin}
             </Link>
           </nav>

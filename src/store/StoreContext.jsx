@@ -5,7 +5,7 @@ import {
   initialMessages,
 } from "../data/catalog";
 
-const KEY = "alamiya-store-v1";
+const KEY = "alamiya-store-v2";
 const StoreContext = createContext(null);
 
 function loadState() {
