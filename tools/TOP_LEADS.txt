@@ -1,0 +1,197 @@
+Total top-type leads WITH phone: 195
+
+A | Alger | architect      | Afakbet                                        | +213 0671222325    | Rue n°12
+A | Alger | architect      | Bureau d'etude d'architecture H.S Architectes  | 0661302295         | Cité 03 Caves
+A | Alger | architect      | wls ascenseurs                                 | 0661211046         | 
+A | Alger | architect      | مكتب دراسات الهندسية و التخطيط ديار النور      | +213663100104      | local n7 Cité 1200 Logements
+A | Alger | clinic         | CLINIQUE Inaya                                 | 023 62 88 62       | 
+A | Alger | clinic         | Centre d'imagerie médicale Bounatiro           | 024381236          | 19 Rue Mohamed Belheouane
+A | Alger | clinic         | Clinique Chirurgicale Ibn Sina                 | 023951717          | La marsa
+A | Alger | clinic         | Clinique Diar Saada                            | (213-21) 69 87 11  | 100 chemin Abdelkader, El mouradia
+A | Alger | clinic         | Clinique Essalam - Diabétologie/Endocrinologie | 0561 75 14 79      | Coopérative El Amel Lot n°105
+A | Alger | clinic         | Clinique Lotus                                 | 023861788          | 02 Rue Palestine
+A | Alger | clinic         | Clinique Ophtalmologiste, Docteur BENYAHYA LOU | +213795938484, +213559201493 | 21552100 Rue Kious Mohamed
+A | Alger | clinic         | Clinique Reefak El Feth                        | +213 5550807 49 Fax+213 21388822 | lot n°08 Zone d'équipement A
+A | Alger | clinic         | Clinique Warda Abou                            | +213 794849736     | 
+A | Alger | clinic         | Clinique dentaire ARDENTYS Dr ADHIMENE         | 021 38 72 21;0661 38 86 10;0033 6 22 70 18 20 | 25 Coop El saada
+A | Alger | clinic         | Docteur bourenan gynécologue                   | 0697900413         | 
+A | Alger | clinic         | Dr ait belkacem                                | 023557451          | 
+A | Alger | clinic         | Institut Pasteur d'Algérie                     | 021376850          | Route du petit Staouéli
+A | Alger | clinic         | laboratoire analyse médical                    | +21323835353       | 106 Cité 5 juillet Bts D94
+A | Alger | clinic         | الطبيب بوعلام نيقرو                            | 023776281          | شارع موسى حمداش
+A | Alger | clinic         | عيادة الكافي                                   | 024308506          | شارع ديف محمد
+A | Alger | clinic         | عيادة شهرزاد                                   | +213 21 36 85 57   | 4 Lot Allioua Fodil
+A | Alger | clinic         | مخبر التحاليل الطبية طرزالي                    | +213672490414      | 
+A | Alger | clinic         | مركز التشخيص الطبي للذاكرة                     | 021 79 78 33       | 04 Rue Boufatit Père et Fils
+A | Alger | dentist        | Cabinet de Dentisterie Esthétique Dr barkat    | +213 21 941 901    | 
+A | Alger | dentist        | Cabinet de santé bucco-dentaire                | 0555 25 83 25      | 
+A | Alger | dentist        | Cabinet dentaire Dr Ghazli                     | 0541621020         | 0541 62 10 20 Route de Larbaa
+A | Medea | dentist        | Cabinet dentaire Dr. Halouane Abdelkader       | +213 795669229     | 
+A | Alger | dentist        | Chirurgien dentiste                            | +21323831115       | 
+A | Alger | dentist        | Chirurgien-dentiste Dr Ighilagha Yassine       | +213557133887;+21321556957 | 1 Cité 630 logements B6 N°1
+A | Alger | dentist        | Comptoir Médical Dentaire Vente Matériel et Pr | 0560037927         | Cité 1200 Logements résidence El Bahdja 
+A | Alger | dentist        | Dentiste                                       | 0553584422         | 
+A | Alger | dentist        | Dentiste salim                                 | 0776590701         | 
+A | Alger | dentist        | Docteur Benali Sofiane                         | +213 559 441 848   | 2 Cité 1200 Logements
+A | Medea | dentist        | Docteur Mekaouri                               | +213 696 585 858   | 03 Bloc 26 cité msella'h
+A | Alger | dentist        | Docteur Ounteghar Mohamed                      | +213 557963529     | 29 Boulevard Abane Ramdane
+A | Alger | dentist        | Doctor DERAMCHI L                              | 021633529          | 41 Didouche Mourad
+A | Alger | dentist        | Dr Hamza Benazzouz /Dr Beggah DENTISTE         | +213 666 364 135   | 6 Dr HAMZA BENAZZOUZ /Dr S BEGGAH
+A | Alger | dentist        | Dr ZITOUNE                                     | +213558888773      | B 08
+A | Alger | dentist        | Dr ouazene mounir                              | +213 542084192     | 03 Rue Belhadj Athmane
+A | Medea | dentist        | Dr.Tchoketch                                   | 025781208          | bt 1 porte 54 cité semmana (ex accacia)
+A | Alger | dentist        | Le Beau Sourire                                | +213 557724594     | 
+A | Alger | dentist        | شرشالي                                         | +213772990322      | 5 Rue Saïdi Lakhdar
+A | Alger | dentist        | عيادة الإحسان لطب الأسنان                      | +213772390000      | Les Eucalyptus الكاليتوس
+A | Medea | dentist        | عيادة الإحسان — د. فاسي صلاح الدين             | +213 665699996;+213 25793938 | 
+A | Medea | dentist        | عيادة بسمة التيتري — د.. طرشي نور الدين        | +213 779272727     | 
+A | Alger | dentist        | عيادة زهرة لطب الأسنان                         | 0558479501         | 
+A | Alger | dentist        | عيادة طب وتجميل الاسنان                        | 0550 73 66 26      | Coopérative de l'armée lot n°30 Draria
+A | Alger | dentist        | مركز السويسري لزرع و تجميل الأسنان             | +963994 932 292    | 30 Coopérative de l'armée lot n°30 Drari
+A | Alger | doctors        | Abdelhakim HAZEM                               | 021553633          | voltaire C2 Rue Hamidi Saïd
+A | Alger | doctors        | Badji Fatima                                   | +21321896989       | 115
+A | Alger | doctors        | Cabinet d'Endocrinologie Diabétologue Dr Hadda | +21324363637       | Rue des Frères Fersadou
+A | Alger | doctors        | Cabinet d'ophtalmologie                        | +21321235720       | 
+A | Alger | doctors        | Cabinet d'ophtalmologie Dr F.Z HAMCHI NÉE NIBO | 213550 231 073. 213771 216 105. 21321 38 77 64 | 230 lot mohamed boudiaf ex cic3
+A | Alger | doctors        | Cabinet de Podologie Sanhadji                  | +213 0541 000 447  | 18 Rue Leon Tolstoi
+A | Alger | doctors        | Cabinet de rhumatologie                        | 0664635333         | 
+A | Alger | doctors        | Cabinet médecine interne Bouroubi              | +21323330073       | 
+A | Alger | doctors        | Cabinet spécialisé en orthopédie traumatologie | 0771445803         | 01 cité 280 logements ouled el hadj la c
+A | Medea | doctors        | Cardiologue Dr. A. Selmani & Dr. N. Attalah    | +213 659 11 11 92; +213 559 32 04 28; +213 44558365 | 
+A | Alger | doctors        | Centre d'imagerie médicale                     | 023318318          | 16 Rue Boudjemaa Khalil
+A | Alger | doctors        | Chirurgie urologique dr. Habachi               | 023835566          | 
+A | Alger | doctors        | Chirurgien dentiste Dr BOUGUERA                | 00213770658392     | 
+A | Alger | doctors        | Dermatologue                                   | 0675747387         | 
+A | Alger | doctors        | Dermatologue Dr ALOUI                          | 021 638 425        | Boulevard Krim Belkacem
+A | Alger | doctors        | Docteur Abdelghani Oumeziane                   | 024 48 68 90       | 
+A | Alger | doctors        | Docteur Youcef Guelile le Cardiologue          | 021370780          | 
+A | Alger | doctors        | Dr AHMED MADANI ORTHOPEDIC                     | 021562352          | Rue Mourad Ferhat
+A | Alger | doctors        | Dr Derri                                       | 0021321558149      | 3 Cité des 630 logements, Bat. D5, Numér
+A | Alger | doctors        | Dr Djeddaoui Nacer                             | 0772 27 03 74      | BT 1 cité 200 lgts
+A | Alger | doctors        | Dr M Bellili                                   | 023815418          | 
+A | Alger | doctors        | Dr Mahiddine Yazid                             | +21323361171       | Cité des frères Boukhlil (250 Logts) Bt 
+A | Alger | doctors        | Dr N.Benouniche Chirurgien urologue            | 021 55 65 23       | Bt14 Cité Said Ramdane 224lgts
+A | Alger | doctors        | Dr. Bahlouli Djamal Abdennacer                 | 0558274544         | 42 Rue Benkahla Mohamed
+A | Alger | doctors        | Dr. Rechoum Yahia                              | 021878962          | 
+A | Medea | doctors        | Endocrinologue Diabétologue Dr. A. Elguecier   | +213 549457190;+213 667789095 | 
+A | Medea | doctors        | Endocrinologue Diabétologue Dr. Bellarbi Dhiya | +213 795970697;+213 25793027 | 
+A | Medea | doctors        | General Practitioner — Dr. Boukhatem Amel      | +213 557850587     | 
+A | Alger | doctors        | Gynecologue - Obstétricien                     | 05 52432329        | 25 Rue Agoulmine Nacer
+A | Alger | doctors        | Gynécologue                                    | 021969828          | 
+A | Alger | doctors        | Gynécologue dr kadi                            | +213549243151      | 
+A | Alger | doctors        | LABORATOIRE MÉDICALE KORTEBY ALLAL NAWEL       | 021 92 63 13       | 130, Av Ali Khodja - EL BIAR
+A | Alger | doctors        | Laboratoire D'analyse médicales                | 021247432          | Cité 1200 Logements
+A | Alger | doctors        | Laboratoire d'analyse medical Professeur KACI  | 021738770          | Rue Colonel Chabani Mohamed
+A | Alger | doctors        | Laboratoire d'analyse médicale Docteurs R. Mim | 021386252          | 3 Rue Djadel Mohamed
+A | Alger | doctors        | Laboratoire d'analyses médical                 | 0549602565         | Cité Fatma Nsoumer
+A | Alger | doctors        | Laboratoire d'analyses médicales " El Amal "   | 0541814705         | 98 Lotissement des jeunes aveugles
+A | Alger | doctors        | Laboratoire d'analyses médicales Ibn Sina      | +213 23 33 25 12   | 
+A | Alger | doctors        | Laboratoire de Biologie Médicale Dr Wafa Slima | 021302946          | 105 lotissement C
+A | Alger | doctors        | Médecin pédiatre aucun                         | 023820940          | 
+A | Alger | doctors        | Médical MC                                     | +21321734973       | Rue Ferroukhi Mustapha
+A | Medea | doctors        | Neurologue Dr. Zaouidi Sid Ahmed               | +213 555878251     | 
+A | Medea | doctors        | ORL Dr. Sabih Med Echarif                      | +213 25782805;+213772316608 | 
+A | Medea | doctors        | Orthopedi Traumatologie Dr. Benhafri Abdelaziz | +213 551362700;+213 25783687 | 
+A | Medea | doctors        | Pneumo-Physiologie Allergologie Dr. Kardi F.   | +213 25793927      | 
+A | Alger | doctors        | Professeur K.L. Ammar Ferhani                  | +213699 15 25 99   | cité Ain-allah,bâtiment 406 A 1er étage
+A | Alger | doctors        | Spécialiste des maladies Respiratoires Et Alle | 0555179705         | Cité du 20 Aout
+A | Alger | doctors        | Traumatologie Orthopédie                       | 0561150048         | 
+A | Medea | doctors        | Zitouni Lab                                    | 025780961          | 
+A | Alger | doctors        | médecin urologue, stérilité et circoncision Dr | 0557 16 71 85      | 
+A | Alger | doctors        | pédiatrie, DR BOUKERMA. H                      | 0540664923         | 
+A | Medea | doctors        | أخصائي في أمراض القلب والشرايين د. بن عامر عبد | +213 25793737;+213 542272304 | 
+A | Alger | doctors        | الحكيم قوري محمد                               | 0665515666         | El Hamiz
+A | Alger | doctors        | الحكيم: مدور: جراحة الفم، الفك , الوجه و الرقب | +213675527485      | boulevard Ibrahim HADJRÈS (arrêt de bus 
+A | Alger | doctors        | الدكتور بوعلي- جراحة المخ و العمود الفقري      | 023751698          | 16 Rue Abderrahmene Hergma
+A | Alger | doctors        | الدكتور شعبان سمير جراح عظام                   | 0550162058         | Cité 1090 LSP bâtiment B13 N°4 BABA Hass
+A | Alger | doctors        | الدكتورة ف. درافلي زحاف. الطب الداخلي و القلب  | 0557 4563443       | 
+A | Alger | doctors        | السيدة بن نافلة                                | 0772895954         | 
+A | Alger | doctors        | الطبيبة بننيني ث طب عام                        | 0021323300664      | 76 lot Abdelkader ouahrani
+A | Alger | doctors        | النحلة التلية (التداوي بالنحل)                 | 0550663127         | 
+A | Alger | doctors        | بساي                                           | +21321970697       | 22
+A | Alger | doctors        | بلقصة يزيد مختص العظام والمفاصل                | +213556237094      | 
+A | Alger | doctors        | بلهبري طب القلب                                | 0669234723         | 5 شارع دزيري عبد الكريم
+A | Alger | doctors        | بوتوشانت طب الداخلي                            | 021555223          | Rue des Frères Mokhtari
+A | Alger | doctors        | د.لرجان.ك جراحة العظام و الكسور جراحة اليد     | 0540899471         | 4B 498 logts
+A | Alger | doctors        | سبيل الشفاء                                    | 0790922909         | 
+A | Medea | doctors        | طبيب العيون د. مزيغي شوقي و د. منكور فضيل      | +213 558901897;+21325586687;+213 25782420 | 
+A | Alger | doctors        | طبيبة عيون                                     | +213 23 81 76 85   | cite 8 mai 45,Bt.18B N° 1 Bab Ezzouar so
+A | Medea | doctors        | عيادة أمراض الجهاز الهضمي والتنظير الباطني — د | +213 676413836;+213 555461296 | 
+A | Alger | doctors        | عيادة أمراض القلب و الأوعية الدكتور م. بوسنه   | 0553927034         | Coopérative El Badr, Bendjaida
+A | Alger | doctors        | عيادة الدكتور فوضيل                            | +21321267123       | 
+A | Alger | doctors        | مخبر التحاليل الطبية                           | +21321960802       | 
+A | Alger | doctors        | مركز التصوير الطبي من ياكر                     | 023782828          | 27 Avenue Fellah Mohamed
+A | Alger | doctors        | ملعب طب الأعصاب                                | 0771781848         | Rue Ahmed Touzem
+A | Alger | estate_agent   | Anis                                           | 0774204319         | 
+A | Alger | estate_agent   | Area Immobilier                                | +213559261230      | 
+A | Alger | estate_agent   | CNI                                            | 0550062875         | 
+A | Alger | estate_agent   | Immo d'or                                      | +21245305          | Boulevard de l'Université
+A | Alger | estate_agent   | Sihon                                          | +21321969518       | 
+A | Alger | guest_house    | Maison d'hôtes Zitouni                         | 0552295491         | 04 Rue Boudjemaa Khalil
+A | Alger | hotel          | Adghir Grand Hotel                             | +213 21 21 52 67   | Boulevard Front de Mer
+A | Alger | hotel          | Central Touring Hotel                          | 044171918          | 9 Rue Abane Ramdane
+A | Alger | hotel          | Djurdjura                                      | 021635455          | 6 Rue Mera
+A | Alger | hotel          | Dortoir Ennour                                 | 0779251565         | 4 avenue Mahmoud Boudjatit
+A | Medea | hotel          | Dortoir familial                               | 025784703          | Boulevard de l'ALN
+A | Alger | hotel          | HOTEL ARCACGON                                 | 023854922;023855568 | 
+A | Alger | hotel          | Hotel Amsterdam 21 Rouïba                      | +21321 85 68 68    | 
+A | Alger | hotel          | Hotel madaure                                  | 020339998          | Rue Djenane Achabou
+A | Alger | hotel          | Hôtel Albert 1er                               | +213 21 73 65 06   | 5 Avenue Pasteur
+A | Alger | hotel          | Hôtel Audin                                    | +21328130070       | Rue Mekideche
+A | Alger | hotel          | Hôtel De L'Aéroport                            | +213 21 50 6 250   | نهج مولود فرعزن
+A | Alger | hotel          | Hôtel El Riadh فندق الرياض                     | +213 21 45 23 58   | 
+A | Alger | hotel          | Hôtel Faiz                                     | +213 21446632      | 113 rue Saïd hamdine
+A | Alger | hotel          | Hôtel Les Capuccines - Said Hamdine            | +21323598272       | 
+A | Alger | hotel          | Hôtel Rais                                     | +213 21 86 21 00   | Rue Sadji Mustapha
+A | Alger | hotel          | Hôtel Royal - Sekhri                           | +21320191591       | 
+A | Alger | hotel          | Hôtel Sofitel فندق سوفيتل الجزائر              | +213 21 68 52 10   | 172 Rue Hassiba Benbouali شارع حسيبة بن 
+A | Alger | hotel          | Hôtel Sweet Rouiba                             | 023854444          | 
+A | Alger | hotel          | Hôtel familial                                 | +21323832222       | rue Bousshaqi
+A | Alger | hotel          | Hôtel moderne                                  | +213 21718358      | 
+A | Alger | hotel          | Hôtel salmi                                    | 021782094          | 17 Rue Yahia Benaiche
+A | Alger | hotel          | Sultan Club                                    | +213 21 32 66 46   | 
+A | Alger | hotel          | l'auberge du Moulin                            | +21321 36 10 73    | 24 Rue Abane Ramdane
+A | Alger | hotel          | نزل السفينة                                    | 0556480253         | 90
+A | Alger | laboratory     | Laboratoire d'analyses Air djbarra             | 044179054          | 31
+A | Alger | laboratory     | Radiologie Cytologie                           | +213 023 52 12 12  | 
+A | Alger | lawyer         | Avocate                                        | +213791766315      | 14 Rue Zergane
+A | Medea | lawyer         | شركة بوعمرة و بوقلقال للمحاماة                 | +21325589817       | Rue colonel si m'hamed bounaamane
+A | Alger | lawyer         | محضر قضائي                                     | 0779684680         | Bt 12 N 01 Cité Makhlouf Mahmoud (EGECO)
+A | Alger | lawyer         | محضرة قضائية بوقنداقجي م                       | +213772839808      | Cité Smail Yefsah
+A | Alger | lawyer         | مكتب الاستاذ نايت عاشور بلال                   | +213661538336      | Chemin de Aïn Naadja
+A | Alger | lawyer         | مكتب محاماة الأستاذة أحمد شاوش نسرين           | +213556063643      | 20 Lot n 20 des jeunes aveugles
+A | Alger | lawyer         | مكتب محاماه                                    | 0550118072         | 
+A | Alger | optician       | Belaid                                         | +213559322738      | Rue du Lycée
+A | Alger | optician       | Optic'b +                                      | 0560024287         | 
+A | Alger | optician       | Optique el RAhma                               | 00213662560390     | 17 lotissement F
+A | Alger | optician       | Optique médical A.manseur                      | +21321314806       | Rue du marché
+A | Alger | optician       | chez B                                         | 0560024287         | Place des Martyrs
+B | Alger | car_repair     | Casa Paint                                     | 0770650550         | 26
+B | Alger | car_repair     | Central Maintenance Automobile                 | 0559643632         | 38 Boulevard Khaiti Ahmed
+B | Alger | car_repair     | Design et securite                             | 0553958722         | 0553958722 588 route nationnal n°11hamam
+B | Alger | car_repair     | ENV ECO                                        | 0661604808         | 
+B | Alger | car_repair     | Entretien et reparation, Electricité, Programm | 0550593506         | 
+B | Alger | car_repair     | GPL C SAHEL                                    | 0550 51 33 17      | 
+B | Alger | car_repair     | Hamiz électricité Disel                        | 0551174437         | 
+B | Alger | car_repair     | ITKAN SIRGHAZ                                  | +213553311813 / +213772624636 | 
+B | Alger | car_repair     | MAJOR GRUE                                     | 0557819925         | Rue Youcer Boubaya
+B | Alger | car_repair     | MOUNIR DIESEL ÉVOLUTION                        | 0559497040         | Vers Déli Ibrahim - ElAchour
+B | Alger | car_repair     | Pare-brise Plus                                | +213669043705      | Boulevard Mohamed Boudiaf
+B | Alger | car_repair     | Pare-choc Carénage                             | +213 553101379     | 
+B | Alger | car_repair     | SARL Khadi Gaz GPL                             | 0556170430         | 
+B | Alger | car_repair     | SARL SOLUTION GPL                              | 0554900995         | 
+B | Alger | car_repair     | SERVICE GPLC                                   | +213666828025      | 
+B | Alger | car_repair     | Scanner Auto                                   | 0773356248         | 
+B | Alger | car_repair     | Scanner Auto VAG (VOLKSWAGEN,SEAT,SKODA,AUDI,P | +213 778771220     | Rue de Biskra
+B | Alger | car_repair     | sovac volkswagen service                       | 06 60807315        | 
+B | Alger | car_repair     | زونكة                                          | 0556775297         | 
+B | Alger | car_repair     | نحب بيع و تغيير عجلات و إطارات السيارات        | +213 555 53 30 21  | N61, Les Eucalyptus, Algeria
+B | Alger | travel_agency  | Agence de voyages et de tourisme               | 0561161471         | 06 mohamed bouderba
+B | Alger | travel_agency  | Ben arousse                                    | 0561370416         | 
+B | Alger | travel_agency  | Chet Oui                                       | +21321249905       | 
+B | Alger | travel_agency  | Major grue                                     | 0557819925         | Rue Youcer Boubaya
+B | Alger | travel_agency  | Reise Tours                                    | 023 928 669        | 
+B | Alger | travel_agency  | just easy travel                               | 05 50579115        | Boulevard Krim Belkacem
+B | Alger | travel_agency  | تي و م للسياحة و السفر                         | 00213550322808     | g4 Sastra
+B | Alger | travel_agency  | وكالة السياحة و السفر                          | 0561161471         | 06 bouderba
+B | Alger | travel_agency  | وكالة هونستي للسياحة و الأسفار                 | 0560201989         | 023299169 hai el louz Baba Hassen
