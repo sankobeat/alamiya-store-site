@@ -1,0 +1,13 @@
+skip FR|Paris 404
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   fail overpass-api.de HTTP Error 406: Not Acceptable
+   fail overpass-api.de HTTP Error 406: Not Acceptable
+   fail overpass-api.de HTTP Error 406: Not Acceptable
+NODATA FR|Marseille
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   non-json from overpass.kumi.systems <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+   fail overpass-api.de HTTP Error 406: Not Acceptable
+   fail overpass-api.de <urlopen error [WinError 10060] A connection attem

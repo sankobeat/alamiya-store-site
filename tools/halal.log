@@ -1,0 +1,13 @@
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+done FR|Paris 404
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass-api.de HTTP Error 502: Bad Gateway
+done FR|Marseille 45
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+done FR|Lyon 155
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass.kumi.systems Expecting value: line 1 column 1 (char 0)
+   fail overpass-api.de <urlopen error [WinError 10060] A connection attem
