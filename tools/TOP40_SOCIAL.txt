@@ -1,0 +1,123 @@
+TOP 40 - businesses with ACTIVE social media and NO own website
+(source: OpenStreetMap social links; only real business pages kept)
+
+ 1. Boucherie EL WAFA
+    Alger | butcher | +213550608066
+    social: boucherie.el.wafa / boucherie.el.wafa
+ 2. Taj Mahal
+    Alger | restaurant | +213 21 91 29 40/ +2131 367626 Mob:0549 60 77 33
+    social: algiers.tajmahal;microsoft / algiers.tajmahal
+ 3. Maison de beauté Coloriste Radia
+    Alger | hairdresser | tel non renseigne
+    social: coiffcolorradia / @coloristeradia
+ 4. Garden City غاردن سيتي
+    Alger | mall | +213 023 07 65 12
+    social: gardencityshoppingmall / @gardencitydz
+ 5. Pizzeria l'Abri-côtier; بيتزيريا المشماشية
+    Alger | fast_food | +213 23 10 92 39
+    social: @labricotier4
+ 6. Qwartz Burger
+    Alger | fast_food | +213799119747
+    social: @qwartz_burger93
+ 7. Babylone Coffee
+    Alger | cafe | +213 5 51673395
+    social: BabyloneCoffeeShop
+ 8. Boulangerie Patisserie Pâtisserie Phare
+    Alger | bakery | +213 542 93 54 08
+    social: PatisseriePhare
+ 9. Cabinet de Podologie Sanhadji
+    Alger | doctors | +213 0541 000 447
+    social: Pedicure-Podologue-Alg%C3%A9rie-749514688473728
+10. Cabinet dentaire Dr. Halouane Abdelkader
+    Medea | dentist | +213 795669229
+    social: profile.php
+11. Candy Shop
+    Alger | cafe | +213 5 54157281
+    social: candyshopDZ
+12. Cardiologue Dr. A. Selmani & Dr. N. Attalah
+    Medea | doctors | +213 659 11 11 92; +213 559 32 04 28; +213 44558365
+    social: Dr.SELMANI.Cardiologue.Medea
+13. Casa School
+    Medea | language_school | +213 549509179;+213 770505146
+    social: profile.php
+14. Clinique Reefak El Feth
+    Alger | clinic | +213 5550807 49 Fax+213 21388822
+    social: Clinique-Reefak-el-Feth
+15. Crèche Soleil du jour
+    Alger | kindergarten | +213 561 74 16 80
+    social: Cr%C3%A9che-Soleil-du-jour-1553851668165657
+16. El Kounouz
+    Alger | restaurant | +213 21 37 91 65
+    social: ElKounouz
+17. Endocrinologue Diabétologue Dr. A. Elguecier
+    Medea | doctors | +213 549457190;+213 667789095
+    social: profile.php
+18. FUN - Pizzeria Salon de thé
+    Alger | restaurant | +213 555 695 366
+    social: PizzaFUNClub
+19. Lata
+    Alger | cafe | +213 7 91613414
+    social: latay.shop
+20. Mallorca
+    Medea | restaurant | +21325599200
+    social: MallorcaGouterLaDifferenceMedea
+21. Pizza Pino
+    Alger | restaurant | +213552940052
+    social: Pino-pizza
+22. Porto Allegro
+    Alger | restaurant | +213 21 36 55 55
+    social: Porto-Allegro
+23. Signature Restaurant
+    Alger | restaurant | +213555903839
+    social: SignatureRestaurantDZ
+24. الحكيم: مدور: جراحة الفم، الفك , الوجه و الرقبة
+    Alger | doctors | +213675527485
+    social: meddour.comfc
+25. قاعة الرياضة
+    Alger | fitness_centre | +213561412502
+    social: Salle-de-sport-Forme-Express-Birtouta-279330362561609
+26. مكتب دراسات الهندسية و التخطيط ديار النور
+    Alger | architect | +213663100104
+    social: DIARELNOOR
+27. Clinique Kardia
+    Alger | clinic | tel non renseigne
+    social: Cliniquealgerie
+28. Dr.Tamourt Athmane
+    Alger | doctors | tel non renseigne
+    social: Dr.TAMOURT.Cardiologue
+29. Frais Maison فري ميزون
+    Alger | restaurant | tel non renseigne
+    social: KYZFraisMaison
+30. GALERIES EL BAHDJA
+    Alger | electronics | tel non renseigne
+    social: galeries.elbahdja
+31. Hotel Soltane
+    Alger | hotel | tel non renseigne
+    social: SPA.LALA.AMIRA
+32. Innovac Salon
+    Alger | furniture | tel non renseigne
+    social: innovacdepuis1998
+33. Institute de Beauté Le Secret des Anges
+    Alger | beauty | tel non renseigne
+    social: Lesangesontlapeaudouce
+34. L'Olivier
+    Alger | restaurant | tel non renseigne
+    social: lolivieralger
+35. La Braise Resto-Snack
+    Alger | fast_food | tel non renseigne
+    social: La-Braise-Resto-Snack-1750155895093928
+36. La Casa Des Ongles
+    Alger | beauty | tel non renseigne
+    social: lacasadesonglesbysoumia
+37. Le vieil Alger
+    Alger | cafe | tel non renseigne
+    social: Café-Restaurant-Le-Vieil-Alger-409157122866951
+38. OumniaNail's
+    Alger | beauty | tel non renseigne
+    social: OumniaNails-376186822841500
+39. Salon Rio
+    Alger | furniture | tel non renseigne
+    social: Salon-rio-144399882720653
+40. 2 Jumeaux
+    Alger | supermarket | 0771151779
+    social: market.2j

@@ -1,0 +1,148 @@
+[
+ {
+  "name": "Mallorca",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/MallorcaGouterLaDifferenceMedea?fref=ts"
+  ],
+  "phone": "+21325599200",
+  "kind": "restaurant"
+ },
+ {
+  "name": "Cabinet dentaire Dr. Halouane Abdelkader",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/profile.php?id=100067567560404"
+  ],
+  "phone": "+213 795669229",
+  "kind": "dentist"
+ },
+ {
+  "name": "Endocrinologue Diabétologue Dr. A. Elguecier",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/profile.php?id=100083338442497"
+  ],
+  "phone": "+213 549457190;+213 667789095",
+  "kind": "doctors"
+ },
+ {
+  "name": "أكاديمية هداية",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/profile.php?id=100094696242365"
+  ],
+  "phone": "+213 799966870",
+  "kind": "school"
+ },
+ {
+  "name": "Cardiologue Dr. A. Selmani & Dr. N. Attalah",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/Dr.SELMANI.Cardiologue.Medea"
+  ],
+  "phone": "+213 659 11 11 92; +213 559 32 04 28; +213 44558365",
+  "kind": "doctors"
+ },
+ {
+  "name": "Casa School",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/profile.php?id=100076058847923"
+  ],
+  "phone": "+213 549509179;+213 770505146",
+  "kind": "language_school"
+ },
+ {
+  "name": "Le Coq",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team : (Superadlen)"
+  ],
+  "kind": "restaurant"
+ },
+ {
+  "name": "Bibliothèque centrale",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team : (Superadlen)"
+  ],
+  "kind": "library"
+ },
+ {
+  "name": "EPSP",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team : (Superadlen)"
+  ],
+  "kind": "clinic"
+ },
+ {
+  "name": "Département de Science et Technologie",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team : (Superadlen)"
+  ],
+  "kind": "college"
+ },
+ {
+  "name": "دائرة وامري",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team (Adlen)"
+  ],
+  "kind": "government"
+ },
+ {
+  "name": "بلدية وامري",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team (Adlen);Local Knowledge"
+  ],
+  "kind": "townhall"
+ },
+ {
+  "name": "Algérie Poste Ouamri",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team (Adlen);Local Knowledge"
+  ],
+  "phone": "+213 23923200",
+  "kind": "post_office"
+ },
+ {
+  "name": "Mosquée Abi Hamid Al Ghazali",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team (Adlen)"
+  ],
+  "kind": "place_of_worship"
+ },
+ {
+  "name": "مسجد حمزة بن عبد المطلب",
+  "city": "Medea",
+  "links": [
+   "FB: Algerie Mapper Team (Adlen)"
+  ],
+  "kind": "place_of_worship"
+ },
+ {
+  "name": "ONEFD Medea",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/algerie.onefd/"
+  ],
+  "phone": "+213 23158821",
+  "kind": "college"
+ },
+ {
+  "name": "مديرية الشؤون الدينية و الأوقاف لولاية المدية",
+  "city": "Medea",
+  "links": [
+   "https://www.facebook.com/diniya026",
+   "https://www.facebook.com/marwalgeria",
+   "https://www.instagram.com/marw.algerie/"
+  ],
+  "kind": "government"
+ }
+]

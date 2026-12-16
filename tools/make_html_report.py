@@ -166,7 +166,7 @@ for r in actionable:
     links.append('<a class="mini" href="https://www.facebook.com/search/pages/?q=%s" target="_blank" rel="noopener" title="Chercher sur Facebook">FB</a>' % esc(fq))
 
     TR.append(
-        '<tr data-group="%s" data-city="%s" data-hay="%s" data-key="%s"%s%s>'
+        '<tr data-group="%s" data-city="%s" data-hay="%s" data-key="%s"%s%s%s>'
         '<td class="tk"><input type="checkbox" class="chk" title="Deja un site web"></td>'
         '<td><span class="tier t%s">%s</span></td>'
         '<td class="nm">%s</td>'
@@ -180,6 +180,7 @@ for r in actionable:
             esc(r["city"] + "|" + r["name"]),
             ' data-site="1"' if r.get("domain_hint") else '',
             ' data-rec="1"' if r.get("rec") else '',
+            ' data-soc="1"' if r.get("social") else '',
             esc(r["tier"]), esc(r["tier"]),
             esc(r["name"]), esc(r["type"]), esc(r["group"]),
             " ".join(links) or '<span class="muted">-</span>',
@@ -277,6 +278,9 @@ HTML = """<!DOCTYPE html>
     <label class="chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:12.5px;font-weight:700;color:#1954b3">
       <input type="checkbox" id="rec" style="width:auto"> recommandes seulement (dentistes, cliniques, hotels, architectes, avocats, auto-ecoles, quincailleries…)
     </label>
+    <label class="chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:12.5px;font-weight:700;color:#15803d">
+      <input type="checkbox" id="soc" style="width:auto"> actifs sur les reseaux sociaux (page Facebook / Instagram)
+    </label>
   </div>
 
   <p class="cnt" id="cnt"></p>
@@ -298,7 +302,7 @@ __ROWS__
   var rows=Array.prototype.slice.call(tb.rows);
   function apply(){
     var term=(q.value||'').toLowerCase().trim(), g=grp.value, c=city.value, t=tier.value,
-        onlyRec = rec && rec.checked, n=0;
+        onlyRec = rec && rec.checked, onlySoc = soc && soc.checked, n=0;
     rows.forEach(function(r){
       var ok=true;
       if(term && r.dataset.hay.indexOf(term)===-1) ok=false;
@@ -306,6 +310,7 @@ __ROWS__
       if(c && r.dataset.city!==c) ok=false;
       if(t && r.dataset.tier!==t) ok=false;
       if(onlyRec && !r.dataset.rec) ok=false;
+      if(onlySoc && !r.dataset.soc) ok=false;
       if(hide && hide.checked && r.classList.contains('has-site')) ok=false;
       r.style.display = ok ? '' : 'none';
       if(ok) n++;
@@ -334,6 +339,8 @@ __ROWS__
   hide.addEventListener('change', apply);
   var rec = document.getElementById('rec');
   rec.addEventListener('change', apply);
+  var soc = document.getElementById('soc');
+  soc.addEventListener('change', apply);
 
   [q,grp,city,tier].forEach(function(el){ el.addEventListener('input',apply); el.addEventListener('change',apply); });
   paint(); apply();
