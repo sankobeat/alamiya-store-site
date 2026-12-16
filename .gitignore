@@ -6,3 +6,6 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 npm-debug.log*
+
+# lead research raw data dump (regenerate with tools/osm_leads.py)
+tools/leads_osm.json
