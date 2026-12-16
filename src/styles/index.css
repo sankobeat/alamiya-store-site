@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 font-body text-slate-900 antialiased;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading font-bold leading-tight text-slate-900;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-[3px] ring-brand-500/50 ring-offset-2;
+  }
+
+  ::selection {
+    @apply bg-brand-100 text-brand-900;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-container px-5;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold
+           transition-all duration-200 ease-out;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-700 text-white shadow-card hover:-translate-y-0.5 hover:bg-brand-800 hover:shadow-lift;
+  }
+
+  .btn-accent {
+    @apply btn bg-electric-400 text-brand-950 shadow-card hover:-translate-y-0.5 hover:bg-electric-500;
+  }
+
+  .btn-ghost {
+    @apply btn border border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-800;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-card;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-700;
+  }
+
+  .section {
+    @apply py-14 md:py-20;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800
+           outline-none transition-colors placeholder:text-slate-400 focus:border-brand-500;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition-colors;
+  }
+}
+
+/* Grid / circuit-board style background for dark blue bands */
+.bg-circuit {
+  background-color: #0b1733;
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.14) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Soft blue glow */
+.glow-blue {
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.45), transparent 68%);
+  filter: blur(60px);
+}
+
+.glow-yellow {
+  background: radial-gradient(circle, rgba(250, 204, 21, 0.35), transparent 68%);
+  filter: blur(60px);
+}
+
+/* Electric yellow accent bar */
+.bar-electric {
+  background: linear-gradient(to left, #1d4ed8, #3b82f6 45%, #facc15 100%);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---- Brand marquee: infinite horizontal scroll ---- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  overflow: hidden;
+}
+
+/* ---- Carousel: horizontal snap scroller ---- */
+.carousel-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 0.75rem;
+}
+
+.carousel-track > * {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none;
+  }
+  .carousel-track {
+    scroll-behavior: auto;
+  }
+}
