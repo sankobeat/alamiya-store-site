@@ -131,8 +131,8 @@ RECOMMENDED = {
 for r in prospects:
     r["rec"] = r["type"] in RECOMMENDED
 
-# ---- the actionable list: contactable prospects (phone or facebook) ----
-actionable = [r for r in prospects if r["phone"] or r["facebook"]]
+# ---- the actionable list: contactable prospects (phone, facebook or social page) ----
+actionable = [r for r in prospects if r["phone"] or r["facebook"] or r.get("social")]
 actionable.sort(key=lambda r: (r["tier"] != "A", r["tier"] != "B", -r["score"], r["city"], r["name"]))
 
 TR = []
@@ -162,6 +162,9 @@ for r in actionable:
     links.append('<a class="mini g" href="https://www.google.com/search?q=%s" target="_blank" rel="noopener" title="Verifier si un site existe">Google</a>' % esc(gq))
     if r.get("domain_hint"):
         links.append('<a class="mini site" href="https://%s" target="_blank" rel="noopener" title="Domaine trouve par DNS - a verifier">%s</a>' % (esc(r["domain_hint"]), esc(r["domain_hint"])))
+    for s in (r.get("social") or []):
+        lab = "Instagram" if "instagram" in s else ("TikTok" if "tiktok" in s else "Facebook")
+        links.append('<a class="mini fb" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(s), lab))
     fq = (r["name"]).replace(" ", "+")
     links.append('<a class="mini" href="https://www.facebook.com/search/pages/?q=%s" target="_blank" rel="noopener" title="Chercher sur Facebook">FB</a>' % esc(fq))
 
