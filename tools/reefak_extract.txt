@@ -1,0 +1,235 @@
+TITLE ['Reefak El Feth &#8211; Clinique Reefak El Feth']
+IMG 49
+  I https://reefakelfeth.com/storage/2015/12/header.png
+  I data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAMAAABBPP0LAAAAbFBMVEVzldTg4ODS0tLxDwDtAwDjAADD0uz39/fy8vL3k4nzgna4yOixwuXu7u7s6+zn5+fyd2rvcGPt
+  I data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAMAAABBPP0LAAAAt1BMVEWSmb66z+18msdig8La3u+tYX9IaLc7W7BagbmcUW+kqMr/q6n+//+hsNv/lIr/jIGMnNLJyOP9
+  I data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAMAAABBPP0LAAAAilBMVEUPckAGaTUAYCjh4uHm5uba2tqSv6mIuKH6+/v39/d7sZZ0rJBuqYtnpYaNmYHw2Nfz7Ozy8fHu
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide1-1.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide2.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide3.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide4.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide5.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide6.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/rad7.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide7.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide8.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide9.jpg
+  I https://reefakelfeth.com/storage/revslider/slider-ar/slide10.jpg
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlMS0xLmpwZw==
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlMi5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlMy5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlNC5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlNS5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlNi5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3JhZDcuanBn
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlNy5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlOC5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlOS5qcGc=
+  I Ly9yZWVmYWtlbGZldGguY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy9yZXZzbGlkZXIvc2xpZGVyLWFyL3NsaWRlMTAuanBn
+  I https://reefakelfeth.com/storage/2024/11/emergency-room2-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/emergency-room1-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/maternity-care-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/maternity-care1-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/baby-weight-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/baby-weight1-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/microscope-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/microscope1.png
+  I https://reefakelfeth.com/storage/2024/11/x-rays-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/x-rays1-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/surgery-room-150x150.png
+  I https://reefakelfeth.com/storage/2024/11/surgery-room1-150x150.png
+  I https://reefakelfeth.com/storage/2019/09/heart.png
+  I https://reefakelfeth.com/storage/2024/10/doctors.jpg
+CSS []
+COLORS [('#ffffff', 86), ('#2c3791', 53), ('#6972b7', 39), ('#444444', 7), ('#32373c', 3), ('#313131', 2), ('#00d084', 2), ('#0693e3', 2), ('#000000', 2), ('#353535', 2), ('#424f59', 2), ('#171717', 2), ('#7a00df', 1), ('#3858e9', 1), ('#2145e6', 1), ('#183ad6', 1)]
+H3| NOS SPÉCIALITÉS H24 &#8211; 7J/7
+H3| Urgences médico-chirurgicales
+H3| Gynécologie
+H3| Pédiatrie
+H3| Laboratoire
+H3| Radiologie
+H3| Chirurgie générale
+H3| Nos médecins
+H4| Découvrezla clinique
+H2| Nous mettons à votre disposition tout notre sérieux et toute notre compétence.
+H4| Ils nous font confiance
+H2| VACCINATION PÉDIATRIQUE
+H3| DIMANCHE &#8211; MARDI &#8211; VENDREDI
+TEL ['0384615385', '076923077', '+213555080749', '+213 555 08 07 49', '00087001940150', '+213558772141', '0558 77 21 41', '+213555787292', '0555 78 72 92', '0555 08 07 49']
+MAIL ['contact@reefakelfeth.com']
+SOC ['https://www.facebook.com/people/Clinique-Reefak-El-Feth-/100087001940150/', 'https://www.instagram.com/clinique_reefak_el_feth/']
+---- TEXT ----
+Reefak El Feth &#8211; Clinique Reefak El Feth
+Téléphone
+: +213 555 08 07 49
+Email
+: contact@reefakelfeth.com
+Accueil
+A Propos
+Nos Spécialités
+Urgences
+Gynécologie
+Pédiatrie
+Laboratoire
+Radiologie
+Chirurgie Générale
+Chirurgie orthopédique
+Nos Services
+Néonatologie
+Chirurgie
+Gastro-entérologie
+Neuro chirurgie
+Endocrinologie
+Actualités
+Contact
+Français
+English
+العربية
+Tapez un mot-clé ...
+&nbsp;
+Facebook
+Linkedin
+Instagram
+Accueil
+A Propos
+Nos Spécialités
+Urgences
+Gynécologie
+Pédiatrie
+Laboratoire
+Radiologie
+Chirurgie Générale
+Chirurgie orthopédique
+Nos Services
+Néonatologie
+Chirurgie
+Gastro-entérologie
+Neuro chirurgie
+Endocrinologie
+Actualités
+Contact
+Français
+English
+العربية
+Clinique reefak el feth
+À votre service depuis 1976
+hébergement
+toutes les commodités pour une hospitalisation confortable
+accueil
+des salles d'attentes pour chaque service
+radiographie standard
+capteur plan numérique
+mammographie
+numérique dernière génération
+scanner
+16 barettes
+echographe
+dernière génération
+laboratoire médical
+ouvert 24h/24 et 7j/7
+gastro-enterologie
+fibroscopie et colonoscopie
+bloc opératoire
+norme iso 5
+urgences
+salle de déchocage
+NOS SPÉCIALITÉS H24 &#8211; 7J/7
+Urgences médico-chirurgicales
+Savoir plus
+Gynécologie
+Savoir plus
+Pédiatrie
+Savoir plus
+Laboratoire
+Savoir plus
+Radiologie
+Savoir plus
+Chirurgie générale
+Savoir plus
+Professionnalisme et disponibilité
+Nos médecins
+Dr. BACHA Med Lamine
+Directeur médical (médecin réanimateur)
+Dr. TIR Tarek
+Réanimateur anesthésiste
+Pr. DELIBA Hatim Chakib
+Neuro-Chirurgien (Prise de rendez-vous: 0558 77 21 41)
+Dr. BAHAMIDA Salah
+Gynécologue Obstétricien
+Dr. DJEDDAI Saliha
+Gynécologue Obstétricienne
+Dr. HAMZA Kenza
+Gynécologue Obstétricienne
+Dr. BELMAHDI Mohamed
+Pédiatre
+Dr. REDDAF Yacine
+Pédiatre
+Dr. BOUFNAR Abdelhakim
+Gastrologue – Entérologue (Dimanche - Mardi - Jeudi)
+Dr. BOUCHEMEL Khadidja
+Généraliste
+Dr. MEZUGEUR Mehdi
+Généraliste
+Dr. HIMED Samir
+Généraliste
+Dr. BOUMAHDI Abdelhalim
+Chirurgien
+Dr. MAALEM Salah
+Chirurgien
+Dr. BENLAHDJEL Farid
+Chirurgien Infantile (CCI)
+Dr. DJEGHLAF Fella
+Endocrinologue (Jeudi après-midi)
+Dr. SEBAI Amar
+Cardiologue (Vendredi matin)
+Dr. AMRANE Kamel
+ORL (Dimanche)
+Dr. BENKAIDALI Riad
+Chirurgien Orthopédiste Traumatologue (Prise de rendez-vous: 0555 78 72 92)
+Dr. TALEB Hicham
+Neuro-chirurgien (EMG - Jeudi matin)
+Dr. SADOUKI Fatiha
+Rhumatologue (Samedi - Mercredi)
+Dr. ZANI Farida
+Généraliste
+Dr. HELLAL Linda
+Généraliste
+Neuro-chirurgie
+Tumeur du cerveau
+Hydrocéphalie
+Hémorragie cérébrale
+Rupture d’anévrisme
+Traumatisme cranio-cérébral
+La hernie discale lombaire ou cervicale
+Savoir plus
+Savoir plus
+Gastro-entérite
+Consultation gastro
+Consultation pathologie
+Fibroscopie
+Colonoscopie
+Savoir plus
+Savoir plus
+Néonatologie
+Médecins spécialistes en Néonatologie
+Puériculteurs
+Couveuses d’élevage et de réanimation
+Photothérapie conventionnelle et intensive
+Savoir plus
+Savoir plus
+La clinique
+Crée en 1976, L&rsquo;établissement hospitalier privé Reefak El Feth est une clinique pluridisciplinaire, située dans un quartier 
+&nbsp;
+L’équipe médicale et paramédicale veillera à tout mettre en œuvre afin de vous apporter des soins individualisés de qualité et de 
+Savoir plus
+Savoir plus
+Découvrez
+la clinique
+Nous mettons à votre disposition
+tout notre sérieux et toute notre compétence.
+Contactez-nous
+Contactez-nous
+Ils nous font confiance
+VACCINATION PÉDIATRIQUE
+DIMANCHE &#8211; MARDI &#8211; VENDREDI
+© 2026. Reefak El Feth Tous droits réservés - Propulsé par MIC
