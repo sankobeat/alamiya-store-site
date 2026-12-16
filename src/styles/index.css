@@ -6,13 +6,13 @@
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
   body {
-    @apply bg-paper font-body text-ink-900 antialiased;
-    line-height: 1.7;
+    @apply bg-paper font-body text-ink-800 antialiased;
+    line-height: 1.65;
   }
 
   h1, h2, h3, h4 { @apply font-heading font-bold leading-tight text-ink-900; }
 
-  :focus-visible { @apply outline-none ring-[3px] ring-brand-500/50 ring-offset-2 ring-offset-paper; }
+  :focus-visible { @apply outline-none ring-[3px] ring-brand-400/50 ring-offset-2 ring-offset-paper; }
 
   ::selection { @apply bg-brand-200 text-ink-900; }
 }
@@ -20,84 +20,89 @@
 @layer components {
   .container-page { @apply mx-auto w-full max-w-container px-5; }
 
+  /* ---------- Buttons ---------- */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold
-           transition-all duration-150 ease-out;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-bold
+           transition-all duration-200 ease-out;
   }
   .btn-primary {
-    @apply btn border-2 border-ink-900 bg-ink-900 text-paper shadow-slip-sm
-           hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-slip;
+    @apply btn bg-brand-600 text-white shadow-soft
+           hover:-translate-y-0.5 hover:bg-brand-700 active:translate-y-0;
   }
   .btn-accent {
-    @apply btn border-2 border-ink-900 bg-electric-400 text-ink-900 shadow-slip-sm
-           hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-slip;
+    @apply btn bg-electric-400 text-white shadow-soft
+           hover:-translate-y-0.5 hover:bg-electric-500 active:translate-y-0;
   }
   .btn-ghost {
-    @apply btn border-2 border-ink-900 bg-transparent text-ink-900
-           hover:bg-ink-900 hover:text-paper;
+    @apply btn border-2 border-brand-100 bg-white text-brand-700
+           hover:-translate-y-0.5 hover:border-brand-500 hover:bg-brand-50;
+  }
+  .btn-white {
+    @apply btn bg-white text-brand-700 hover:-translate-y-0.5 hover:bg-brand-50;
   }
 
-  /* A "catalogue slip" — flat paper card with a hard ink border + corner tick */
+  /* ---------- Cards / panels ---------- */
   .card {
-    @apply relative border-2 border-ink-900 bg-white p-6;
+    @apply relative rounded-2xl border border-ink-100 bg-white shadow-card;
   }
-  .slip { @apply relative border-2 border-ink-900 bg-white; }
+  .slip { @apply relative rounded-2xl border border-ink-100 bg-white; }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-brand-700;
+    @apply inline-flex items-center gap-2 text-[0.72rem] font-bold uppercase tracking-[0.18em] text-brand-600;
   }
 
   .section { @apply py-14 md:py-20; }
   .section-alt { @apply bg-paper-2; }
 
   .field {
-    @apply w-full border-2 border-ink-900 bg-white px-4 py-3 text-sm text-ink-800
-           outline-none transition-colors placeholder:text-ink-300 focus:bg-brand-50;
+    @apply w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-sm text-ink-800
+           outline-none transition-colors placeholder:text-ink-300
+           focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
   }
   .chip {
-    @apply inline-flex items-center gap-1.5 border-2 border-ink-900 px-3 py-1.5 text-xs font-bold
-           transition-colors;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1.5
+           text-xs font-bold text-ink-600 transition-colors hover:border-brand-300 hover:text-brand-700;
   }
   .rule-label {
-    @apply flex items-center gap-3 text-[0.68rem] font-bold uppercase tracking-[0.22em] text-ink-400;
+    @apply flex items-center gap-3 text-[0.7rem] font-bold uppercase tracking-[0.22em] text-brand-600;
   }
-  .rule-label::before { content: ""; @apply h-[2px] w-8 bg-ink-900; }
+  .rule-label::before { content: ""; @apply h-[3px] w-7 rounded-full bg-electric-400; }
+
+  .panel { @apply rounded-2xl border border-ink-100 bg-white p-6 shadow-card; }
+  .link-underline { @apply underline decoration-brand-300 decoration-2 underline-offset-4 hover:decoration-brand-600; }
 }
 
-/* ---------- Paper grain + ink bands ---------- */
+/* ---------- Soft page textures ---------- */
 .grain {
-  background-color: #f6f2ea;
+  background-color: #f9f2e8;
   background-image:
-    radial-gradient(rgba(21, 19, 15, 0.055) 1px, transparent 1px),
-    radial-gradient(rgba(21, 19, 15, 0.035) 1px, transparent 1px);
-  background-size: 22px 22px, 22px 22px;
-  background-position: 0 0, 11px 11px;
+    radial-gradient(rgba(19, 63, 134, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(19, 63, 134, 0.03) 1px, transparent 1px);
+  background-size: 26px 26px, 26px 26px;
+  background-position: 0 0, 13px 13px;
 }
 
 .band-ink {
-  background-color: #15130f;
-  background-image: repeating-linear-gradient(
-    -45deg,
-    rgba(246, 242, 234, 0.045) 0 2px,
-    transparent 2px 12px
-  );
+  background-color: #133f86;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(46, 110, 213, 0.75), transparent 46%),
+    radial-gradient(circle at 88% 82%, rgba(255, 141, 7, 0.22), transparent 42%);
 }
 
 .band-brick {
-  background-color: #3d190c;
-  background-image: repeating-linear-gradient(
-    90deg,
-    rgba(246, 242, 234, 0.05) 0 1px,
-    transparent 1px 46px
-  );
+  background-color: #0f3168;
+  background-image:
+    radial-gradient(circle at 78% 12%, rgba(46, 110, 213, 0.65), transparent 48%),
+    radial-gradient(circle at 8% 92%, rgba(255, 141, 7, 0.24), transparent 40%);
 }
 
-/* Diagonal caution stripes (used behind the hero badge / CTA) */
+/* Accent stripe used behind badges / banners */
 .stripes {
+  border-radius: 999px;
   background-image: repeating-linear-gradient(
     -45deg,
-    #15130f 0 14px,
-    #e8b23c 14px 28px
+    #2e6ed5 0 12px,
+    #ff8d07 12px 24px
   );
 }
 
@@ -106,6 +111,7 @@
   display: flex;
   width: max-content;
   gap: 1.25rem;
+  padding-bottom: 0.25rem;
   animation: ticker 46s linear infinite;
 }
 
@@ -137,10 +143,10 @@
 }
 
 /* Legacy utility names kept so older pages keep working, retuned to the new look */
-.bg-circuit { background-color: #15130f; }
-.glow-blue { background: radial-gradient(circle, rgba(232, 178, 60, 0.28), transparent 68%); filter: blur(70px); }
-.glow-yellow { background: radial-gradient(circle, rgba(200, 85, 31, 0.30), transparent 68%); filter: blur(70px); }
-.bar-electric { background: linear-gradient(to left, #c8551f, #e8b23c 60%, #15130f); }
+.bg-circuit { background-color: #133f86; }
+.glow-blue { background: radial-gradient(circle, rgba(77, 137, 225, 0.55), transparent 68%); filter: blur(70px); }
+.glow-yellow { background: radial-gradient(circle, rgba(255, 141, 7, 0.35), transparent 68%); filter: blur(70px); }
+.bar-electric { background: linear-gradient(to left, #ff8d07, #2e6ed5 55%, #133f86); }
 .marquee { display: flex; width: max-content; gap: 1rem; animation: ticker 34s linear infinite; }
 .marquee:hover { animation-play-state: paused; }
 .marquee-mask { overflow: hidden; mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); }
@@ -148,3 +154,8 @@
 .carousel-track > * { scroll-snap-align: start; flex: 0 0 auto; }
 .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Hide native number spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }

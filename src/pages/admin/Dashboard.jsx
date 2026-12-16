@@ -22,14 +22,14 @@ export default function Dashboard() {
     .reduce((sum, o) => sum + o.total, 0);
 
   const stats = [
-    { icon: IconBox, value: products.length, label: t.admin.statProducts, tone: "bg-brand-50 text-brand-700" },
-    { icon: IconMessage, value: messages.length, label: t.admin.statMessages, tone: "bg-amber-50 text-amber-700" },
-    { icon: IconReceipt, value: orders.length, label: t.admin.statOrders, tone: "bg-green-50 text-green-700" },
+    { icon: IconBox, value: products.length, label: t.admin.statProducts, tone: "bg-brand-50 text-brand-600" },
+    { icon: IconMessage, value: messages.length, label: t.admin.statMessages, tone: "bg-electric-400/15 text-electric-500" },
+    { icon: IconReceipt, value: orders.length, label: t.admin.statOrders, tone: "bg-emerald-50 text-emerald-600" },
     {
       icon: IconTrending,
       value: formatPrice(revenue),
       label: t.admin.statRevenue,
-      tone: "bg-violet-50 text-violet-700",
+      tone: "bg-brand-600 text-white",
     },
   ];
 
@@ -39,9 +39,10 @@ export default function Dashboard() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="rounded-2xl bg-circuit p-7">
-        <h1 className="text-2xl font-bold text-white">{t.admin.welcome}</h1>
-        <p className="mt-2 max-w-xl text-sm text-brand-100/80">{t.admin.welcomeSub}</p>
+      <div className="band-ink overflow-hidden rounded-2xl p-7 text-white shadow-card">
+        <span className="stripes mb-4 block h-1.5 w-24" aria-hidden="true" />
+        <h1 className="text-2xl font-black text-white">{t.admin.welcome}</h1>
+        <p className="mt-2 max-w-xl text-sm text-brand-100/85">{t.admin.welcomeSub}</p>
       </div>
 
       {/* Stats */}
@@ -49,15 +50,15 @@ export default function Dashboard() {
         {stats.map((s, i) => {
           const Icon = s.icon;
           return (
-            <div key={i} className="card flex items-center gap-4 p-5">
-              <span className={"grid h-12 w-12 shrink-0 place-items-center rounded-xl " + s.tone}>
+            <div key={i} className="card flex items-center gap-4 p-5 transition-transform hover:-translate-y-0.5">
+              <span className={"grid h-12 w-12 shrink-0 place-items-center rounded-xl shadow-soft " + s.tone}>
                 <Icon className="h-6 w-6" />
               </span>
               <div>
-                <p className="font-heading text-xl font-bold leading-none text-slate-900">
+                <p className="font-heading text-xl font-black leading-none text-ink-900">
                   {s.value}
                 </p>
-                <p className="mt-1.5 text-xs text-slate-400">{s.label}</p>
+                <p className="mt-1.5 text-xs font-semibold text-ink-400">{s.label}</p>
               </div>
             </div>
           );

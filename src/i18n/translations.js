@@ -35,6 +35,24 @@ export const translations = {
       featuredTitle: "منتجات مختارة", featuredLead: "أكثر ما يطلبه عملاؤنا هذا الأسبوع.",
       newArrivalsTitle: "وصل حديثًا", newArrivalsLead: "آخر ما وصل إلى المحل — تصفّح بسرعة.",
       viewAll: "عرض كل المنتجات",
+      trust: [
+        { title: "توصيل سريع", text: "نوصل طلبك إلى باب المنزل أو الورشة." },
+        { title: "دفع عند الاستلام", text: "ادفع نقدًا عند استلام طلبك." },
+        { title: "ضمان الجودة", text: "منتجات أصلية مع ضمان على الأجهزة." },
+        { title: "دعم ومتابعة", text: "فريقنا يجيبك على الهاتف أو واتساب." },
+      ],
+      adviceTitle: "نصائح قبل الشراء", adviceLead: "أشياء مهمة يجب التحقق منها قبل اختيار المنتج.",
+      advice: [
+        { title: "اختر المقاس الصحيح", text: "تحقق من الأبعاد والكمية المطلوبة قبل الطلب لتجنب إعادة الشراء." },
+        { title: "قارن الجودة والسعر", text: "نعرض لك أكثر من ماركة لنفس المنتج حتى تختار الأنسب لميزانيتك." },
+        { title: "اسأل عن الضمان", text: "الأجهزة والإلكترونيات تأتي بضمان — اطلب تفاصيله قبل الدفع." },
+      ],
+      faqTitle: "أسئلة شائعة",
+      faq: [
+        { q: "هل التوصيل متوفر لكل المناطق؟", a: "نعم، نوصل داخل المدينة والمناطق المجاورة. تواصل معنا لتأكيد موعد التوصيل." },
+        { q: "هل يمكنني الدفع عند الاستلام؟", a: "نعم، الدفع نقدًا عند استلام الطلب متوفر لجميع الطلبات." },
+        { q: "كيف أطلب عرض سعر لكمية كبيرة؟", a: "أرسل لنا قائمة احتياجاتك عبر صفحة الاتصال أو واتساب ونحضّر لك عرض سعر." },
+      ],
       whyTitle: "لماذا تختار العالمية؟", whyLead: "نجمع كل احتياجات البيت والورشة في مكان واحد.",
       why: [
         { title: "كل شيء في محل واحد", text: "مواد البناء والسباكة والإنارة والطاقة الشمسية والأجهزة المنزلية في مكان واحد." },
@@ -149,6 +167,24 @@ export const translations = {
       featuredTitle: "Produits sélectionnés", featuredLead: "Les articles les plus demandés cette semaine.",
       newArrivalsTitle: "Nouveautés", newArrivalsLead: "Les derniers arrivages — parcourez en un coup d'œil.",
       viewAll: "Voir tous les produits",
+      trust: [
+        { title: "Livraison rapide", text: "Nous livrons votre commande à domicile ou sur chantier." },
+        { title: "Paiement à la livraison", text: "Payez en espèces au moment de la réception." },
+        { title: "Qualité garantie", text: "Produits d'origine avec garantie sur l'électroménager." },
+        { title: "Conseil et suivi", text: "Notre équipe répond par téléphone ou WhatsApp." },
+      ],
+      adviceTitle: "Les points à vérifier avant de choisir", adviceLead: "Ce qu'il faut contrôler avant d'acheter votre produit.",
+      advice: [
+        { title: "Choisir la bonne taille", text: "Vérifiez les dimensions et la quantité avant de commander." },
+        { title: "Comparer qualité et prix", text: "Plusieurs marques sont proposées pour un même produit." },
+        { title: "Demander la garantie", text: "L'électroménager est garanti — demandez les détails avant l'achat." },
+      ],
+      faqTitle: "Questions fréquentes",
+      faq: [
+        { q: "Livrez-vous dans toutes les wilayas ?", a: "Nous livrons la ville et les environs. Contactez-nous pour confirmer le créneau." },
+        { q: "Puis-je payer à la livraison ?", a: "Oui, le paiement en espèces à la réception est disponible." },
+        { q: "Comment demander un devis en gros ?", a: "Envoyez votre liste via la page contact ou WhatsApp, nous préparons un devis." },
+      ],
       whyTitle: "Pourquoi choisir Al Alamiya ?", whyLead: "Tout pour la maison et le chantier au même endroit.",
       why: [
         { title: "Tout dans un seul magasin", text: "Matériaux, plomberie, éclairage, solaire et électroménager au même endroit." },

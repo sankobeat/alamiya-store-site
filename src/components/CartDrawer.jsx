@@ -20,26 +20,25 @@ export default function CartDrawer({ open, onClose }) {
 
   return (
     <div className="fixed inset-0 z-[60] flex justify-end">
-      {/* overlay */}
       <button
         type="button"
-        className="absolute inset-0 bg-brand-950/50 backdrop-blur-sm"
+        className="absolute inset-0 bg-brand-900/50 backdrop-blur-sm"
         onClick={onClose}
         aria-label={t.nav.close}
       />
 
       <aside
-        className="relative flex h-full w-full max-w-md flex-col bg-white shadow-lift"
+        className="relative flex h-full w-full max-w-md flex-col bg-paper shadow-lift"
         role="dialog"
         aria-modal="true"
         aria-label={t.cart.title}
       >
-        <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
-          <h2 className="flex items-center gap-2 text-lg font-bold text-slate-900">
-            <IconCart className="h-5 w-5 text-brand-700" />
+        <div className="flex items-center justify-between border-b border-ink-100 bg-white px-5 py-4">
+          <h2 className="flex items-center gap-2 text-lg font-black text-ink-900">
+            <IconCart className="h-5 w-5 text-brand-600" />
             {t.cart.title}
             {count > 0 && (
-              <span className="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-bold text-brand-700">
+              <span className="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-black text-brand-700">
                 {count}
               </span>
             )}
@@ -47,7 +46,7 @@ export default function CartDrawer({ open, onClose }) {
           <button
             type="button"
             onClick={onClose}
-            className="grid h-9 w-9 place-items-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50"
+            className="grid h-9 w-9 place-items-center rounded-xl border border-ink-200 text-ink-600 transition-colors hover:bg-brand-50 hover:text-brand-700"
             aria-label={t.nav.close}
           >
             <IconClose className="h-4 w-4" />
@@ -56,54 +55,54 @@ export default function CartDrawer({ open, onClose }) {
 
         {lines.length === 0 ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-4 px-6 text-center">
-            <span className="grid h-16 w-16 place-items-center rounded-full bg-slate-100 text-slate-400">
+            <span className="grid h-16 w-16 place-items-center rounded-full bg-brand-50 text-brand-400">
               <IconCart className="h-8 w-8" />
             </span>
-            <p className="text-sm text-slate-500">{t.cart.empty}</p>
+            <p className="text-sm text-ink-500">{t.cart.empty}</p>
             <Link to="/boutique" onClick={onClose} className="btn-primary">
               {t.cart.emptyCta}
             </Link>
           </div>
         ) : (
           <>
-            <ul className="flex-1 space-y-3 overflow-y-auto px-5 py-4">
+            <ul className="m-0 flex-1 list-none space-y-3 overflow-y-auto p-4">
               {lines.map((line) => (
                 <li
                   key={line.id}
-                  className="flex gap-3 rounded-xl border border-slate-200 p-3"
+                  className="flex gap-3 rounded-2xl border border-ink-100 bg-white p-3 shadow-soft"
                 >
                   <img
                     src={line.product.image}
                     alt={line.product.name[lang]}
-                    className="h-16 w-16 shrink-0 rounded-lg object-cover"
+                    className="h-16 w-16 shrink-0 rounded-xl object-cover"
                   />
                   <div className="flex flex-1 flex-col">
                     <Link
                       to={`/produit/${line.product.slug}`}
                       onClick={onClose}
-                      className="line-clamp-2 text-sm font-bold text-slate-900 hover:text-brand-700"
+                      className="line-clamp-2 text-sm font-bold text-ink-900 hover:text-brand-700"
                     >
                       {line.product.name[lang]}
                     </Link>
-                    <span className="mt-1 text-xs text-slate-400">
+                    <span className="mt-1 text-xs text-ink-400">
                       {formatPrice(line.product.price)} {t.common.currency}
                     </span>
 
                     <div className="mt-2 flex items-center justify-between">
-                      <div className="inline-flex items-center rounded-lg border border-slate-200">
+                      <div className="inline-flex items-center overflow-hidden rounded-xl border border-ink-200">
                         <button
                           type="button"
                           onClick={() => setCartQty(line.id, line.qty - 1)}
-                          className="grid h-7 w-7 place-items-center text-slate-600 hover:bg-slate-100"
+                          className="grid h-7 w-7 place-items-center text-ink-600 hover:bg-brand-50"
                           aria-label="-"
                         >
                           −
                         </button>
-                        <span className="w-8 text-center text-sm font-bold">{line.qty}</span>
+                        <span className="w-8 text-center text-sm font-black">{line.qty}</span>
                         <button
                           type="button"
                           onClick={() => setCartQty(line.id, line.qty + 1)}
-                          className="grid h-7 w-7 place-items-center text-slate-600 hover:bg-slate-100"
+                          className="grid h-7 w-7 place-items-center text-ink-600 hover:bg-brand-50"
                           aria-label="+"
                         >
                           +
@@ -111,13 +110,13 @@ export default function CartDrawer({ open, onClose }) {
                       </div>
 
                       <div className="flex items-center gap-2">
-                        <span className="text-sm font-bold text-brand-700">
+                        <span className="text-sm font-black text-brand-700">
                           {formatPrice(line.lineTotal)} {t.common.currency}
                         </span>
                         <button
                           type="button"
                           onClick={() => removeFromCart(line.id)}
-                          className="grid h-7 w-7 place-items-center rounded-lg text-slate-400 hover:bg-red-50 hover:text-red-600"
+                          className="grid h-7 w-7 place-items-center rounded-lg text-ink-400 transition-colors hover:bg-red-50 hover:text-red-600"
                           aria-label={t.cart.remove}
                           title={t.cart.remove}
                         >
@@ -130,20 +129,20 @@ export default function CartDrawer({ open, onClose }) {
               ))}
             </ul>
 
-            <div className="border-t border-slate-200 px-5 py-4">
+            <div className="border-t border-ink-100 bg-white px-5 py-4">
               <div className="flex items-center justify-between text-sm">
-                <span className="text-slate-500">{t.cart.subtotal}</span>
-                <span className="font-bold text-slate-900">
+                <span className="text-ink-500">{t.cart.subtotal}</span>
+                <span className="font-bold text-ink-900">
                   {formatPrice(subtotal)} {t.common.currency}
                 </span>
               </div>
               <div className="mt-1 flex items-center justify-between text-sm">
-                <span className="text-slate-500">{t.cart.delivery}</span>
-                <span className="font-bold text-green-600">{t.cart.deliveryValue}</span>
+                <span className="text-ink-500">{t.cart.delivery}</span>
+                <span className="font-bold text-brand-600">{t.cart.deliveryValue}</span>
               </div>
-              <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3 text-base">
-                <span className="font-bold text-slate-900">{t.cart.total}</span>
-                <span className="font-heading text-lg font-bold text-brand-700">
+              <div className="mt-3 flex items-center justify-between border-t border-ink-100 pt-3 text-base">
+                <span className="font-black text-ink-900">{t.cart.total}</span>
+                <span className="font-heading text-lg font-black text-brand-700">
                   {formatPrice(subtotal)} {t.common.currency}
                 </span>
               </div>

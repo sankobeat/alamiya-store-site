@@ -1,14 +1,13 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
 import { useStore } from "../store/StoreContext";
 import { formatPrice } from "../data/catalog";
-import { IconCart, IconTrash, IconCheck, IconArrowLeft, IconArrowRight } from "../components/Icons";
+import { IconCart, IconTrash, IconCheck, IconArrowLeft, IconArrowRight, IconShield, IconTruck } from "../components/Icons";
 
 export default function Cart() {
   const { t, lang, isRTL } = useLanguage();
-  const { lines, subtotal, count, setCartQty, removeFromCart, clearCart, createOrder } = useStore();
-  const navigate = useNavigate();
+  const { lines, subtotal, setCartQty, removeFromCart, clearCart, createOrder } = useStore();
 
   const [form, setForm] = useState({ name: "", phone: "", note: "" });
   const [errors, setErrors] = useState({});
@@ -47,13 +46,13 @@ export default function Cart() {
 
   if (placed) {
     return (
-      <section className="section">
-        <div className="container-page max-w-lg text-center">
-          <span className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-green-50 text-green-600">
+      <section className="grain">
+        <div className="container-page max-w-lg py-20 text-center">
+          <span className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-brand-50 text-brand-600">
             <IconCheck className="h-10 w-10" />
           </span>
-          <h1 className="mt-6 text-2xl font-bold text-slate-900">{t.cart.orderPlaced}</h1>
-          <p className="mt-3 text-sm text-slate-500">{t.cart.checkoutNote}</p>
+          <h1 className="mt-6 text-2xl font-black text-ink-900">{t.cart.orderPlaced}</h1>
+          <p className="mt-3 text-sm text-ink-500">{t.cart.checkoutNote}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link to="/boutique" className="btn-primary">
               {t.cart.continueShopping}
@@ -69,33 +68,36 @@ export default function Cart() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-circuit">
-        <div className="glow-blue absolute -top-20 -start-20 h-56 w-56 rounded-full" aria-hidden="true" />
-        <div className="container-page relative py-14 md:py-16">
-          <p className="eyebrow text-brand-200">{t.nav.cart}</p>
-          <h1 className="mt-3 text-3xl font-bold text-white md:text-4xl">{t.cart.title}</h1>
-          <p className="mt-3 max-w-2xl text-base text-brand-100/80">{t.cart.lead}</p>
+      <section className="grain border-b border-ink-100">
+        <div className="container-page py-8 md:py-10">
+          <nav className="flex items-center gap-2 text-xs text-ink-400" aria-label="breadcrumb">
+            <Link to="/" className="hover:text-brand-700">{t.nav.home}</Link>
+            <span aria-hidden="true">/</span>
+            <span className="font-bold text-ink-700">{t.nav.cart}</span>
+          </nav>
+          <h1 className="mt-3 text-2xl font-black text-ink-900 md:text-4xl">{t.cart.title}</h1>
+          <p className="mt-2 max-w-2xl text-sm text-ink-500 md:text-base">{t.cart.lead}</p>
         </div>
       </section>
 
-      <section className="section bg-slate-50">
+      <section className="section bg-paper-2/40">
         <div className="container-page">
           {lines.length === 0 ? (
-            <div className="mx-auto flex max-w-md flex-col items-center gap-5 rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
-              <span className="grid h-20 w-20 place-items-center rounded-full bg-slate-100 text-slate-400">
+            <div className="mx-auto flex max-w-md flex-col items-center gap-5 rounded-3xl border border-ink-100 bg-white p-12 text-center shadow-card">
+              <span className="grid h-20 w-20 place-items-center rounded-full bg-brand-50 text-brand-500">
                 <IconCart className="h-10 w-10" />
               </span>
-              <p className="text-base font-bold text-slate-700">{t.cart.empty}</p>
+              <p className="text-base font-bold text-ink-700">{t.cart.empty}</p>
               <Link to="/boutique" className="btn-primary">
                 {t.cart.emptyCta}
               </Link>
             </div>
           ) : (
-            <div className="grid gap-8 lg:grid-cols-[1.5fr_1fr]">
+            <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr]">
               {/* Lines */}
-              <div className="card overflow-hidden p-0">
+              <div className="overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card">
                 <table className="w-full text-sm">
-                  <thead className="bg-slate-50 text-xs font-bold uppercase tracking-wide text-slate-400">
+                  <thead className="bg-paper-2/60 text-[0.68rem] font-bold uppercase tracking-wide text-ink-400">
                     <tr>
                       <th className="p-4 text-start">{t.cart.item}</th>
                       <th className="hidden p-4 text-start sm:table-cell">{t.cart.unitPrice}</th>
@@ -105,47 +107,47 @@ export default function Cart() {
                   </thead>
                   <tbody>
                     {lines.map((line) => (
-                      <tr key={line.id} className="border-t border-slate-100">
+                      <tr key={line.id} className="border-t border-ink-100">
                         <td className="p-4">
                           <div className="flex items-center gap-3">
                             <img
                               src={line.product.image}
                               alt={line.product.name[lang]}
-                              className="h-14 w-14 shrink-0 rounded-lg object-cover"
+                              className="h-16 w-16 shrink-0 rounded-xl border border-ink-100 object-cover"
                             />
                             <div className="min-w-0">
                               <Link
                                 to={`/produit/${line.product.slug}`}
-                                className="line-clamp-2 font-bold text-slate-900 hover:text-brand-700"
+                                className="line-clamp-2 font-bold text-ink-900 hover:text-brand-700"
                               >
                                 {line.product.name[lang]}
                               </Link>
-                              <span className="mt-0.5 block text-xs text-slate-400">
+                              <span className="mt-0.5 block text-xs text-ink-400">
                                 {line.product.brand}
                               </span>
                             </div>
                           </div>
                         </td>
 
-                        <td className="hidden p-4 text-slate-600 sm:table-cell">
+                        <td className="hidden p-4 text-ink-600 sm:table-cell">
                           {formatPrice(line.product.price)} {t.common.currency}
                         </td>
 
                         <td className="p-4">
-                          <div className="mx-auto inline-flex items-center rounded-lg border border-slate-200">
+                          <div className="mx-auto inline-flex items-center overflow-hidden rounded-xl border border-ink-200">
                             <button
                               type="button"
                               onClick={() => setCartQty(line.id, line.qty - 1)}
-                              className="grid h-8 w-8 place-items-center text-slate-600 hover:bg-slate-100"
+                              className="grid h-9 w-9 place-items-center text-ink-600 hover:bg-brand-50"
                               aria-label="-"
                             >
                               −
                             </button>
-                            <span className="w-9 text-center font-bold">{line.qty}</span>
+                            <span className="w-10 text-center font-black">{line.qty}</span>
                             <button
                               type="button"
                               onClick={() => setCartQty(line.id, line.qty + 1)}
-                              className="grid h-8 w-8 place-items-center text-slate-600 hover:bg-slate-100"
+                              className="grid h-9 w-9 place-items-center text-ink-600 hover:bg-brand-50"
                               aria-label="+"
                             >
                               +
@@ -155,13 +157,13 @@ export default function Cart() {
 
                         <td className="p-4 text-end">
                           <div className="flex items-center justify-end gap-2">
-                            <span className="font-bold text-brand-700">
+                            <span className="font-black text-brand-700">
                               {formatPrice(line.lineTotal)} {t.common.currency}
                             </span>
                             <button
                               type="button"
                               onClick={() => removeFromCart(line.id)}
-                              className="grid h-8 w-8 place-items-center rounded-lg text-slate-400 hover:bg-red-50 hover:text-red-600"
+                              className="grid h-9 w-9 place-items-center rounded-xl text-ink-400 transition-colors hover:bg-red-50 hover:text-red-600"
                               aria-label={t.cart.remove}
                               title={t.cart.remove}
                             >
@@ -176,24 +178,24 @@ export default function Cart() {
               </div>
 
               {/* Checkout */}
-              <div>
+              <div className="space-y-4">
                 <form onSubmit={submit} noValidate className="card p-6">
-                  <h2 className="text-lg font-bold text-slate-900">{t.cart.summary}</h2>
+                  <h2 className="text-lg font-black text-ink-900">{t.cart.summary}</h2>
 
-                  <div className="mt-5 space-y-2 text-sm">
+                  <div className="mt-5 space-y-2.5 text-sm">
                     <div className="flex items-center justify-between">
-                      <span className="text-slate-500">{t.cart.subtotal}</span>
-                      <span className="font-bold text-slate-900">
+                      <span className="text-ink-500">{t.cart.subtotal}</span>
+                      <span className="font-bold text-ink-900">
                         {formatPrice(subtotal)} {t.common.currency}
                       </span>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-slate-500">{t.cart.delivery}</span>
-                      <span className="font-bold text-green-600">{t.cart.deliveryValue}</span>
+                      <span className="text-ink-500">{t.cart.delivery}</span>
+                      <span className="font-bold text-brand-600">{t.cart.deliveryValue}</span>
                     </div>
-                    <div className="flex items-center justify-between border-t border-slate-100 pt-3 text-base">
-                      <span className="font-bold text-slate-900">{t.cart.total}</span>
-                      <span className="font-heading text-lg font-bold text-brand-700">
+                    <div className="flex items-center justify-between border-t border-ink-100 pt-3 text-base">
+                      <span className="font-black text-ink-900">{t.cart.total}</span>
+                      <span className="font-heading text-xl font-black text-brand-700">
                         {formatPrice(subtotal)} {t.common.currency}
                       </span>
                     </div>
@@ -201,7 +203,7 @@ export default function Cart() {
 
                   <div className="mt-6 space-y-4">
                     <div>
-                      <label htmlFor="cname" className="mb-1.5 block text-sm font-bold text-slate-700">
+                      <label htmlFor="cname" className="mb-1.5 block text-sm font-bold text-ink-700">
                         {t.contact.name}
                       </label>
                       <input
@@ -218,7 +220,7 @@ export default function Cart() {
                     </div>
 
                     <div>
-                      <label htmlFor="cphone" className="mb-1.5 block text-sm font-bold text-slate-700">
+                      <label htmlFor="cphone" className="mb-1.5 block text-sm font-bold text-ink-700">
                         {t.contact.phone}
                       </label>
                       <input
@@ -236,7 +238,7 @@ export default function Cart() {
                     </div>
 
                     <div>
-                      <label htmlFor="cnote" className="mb-1.5 block text-sm font-bold text-slate-700">
+                      <label htmlFor="cnote" className="mb-1.5 block text-sm font-bold text-ink-700">
                         {t.contact.message}
                       </label>
                       <textarea
@@ -255,8 +257,23 @@ export default function Cart() {
                     <Arrow className="h-4 w-4" />
                   </button>
 
-                  <p className="mt-3 text-center text-xs text-slate-400">{t.cart.checkoutNote}</p>
+                  <p className="mt-3 text-center text-xs text-ink-400">{t.cart.checkoutNote}</p>
                 </form>
+
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3.5 text-sm text-ink-600 shadow-soft">
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
+                      <IconTruck className="h-5 w-5" />
+                    </span>
+                    {t.product.delivery}
+                  </div>
+                  <div className="flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3.5 text-sm text-ink-600 shadow-soft">
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
+                      <IconShield className="h-5 w-5" />
+                    </span>
+                    {t.product.warranty}
+                  </div>
+                </div>
               </div>
             </div>
           )}

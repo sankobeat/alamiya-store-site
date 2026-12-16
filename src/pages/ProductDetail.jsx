@@ -12,6 +12,7 @@ import {
   IconShield,
   IconTruck,
   IconPhone,
+  IconWhatsapp,
 } from "../components/Icons";
 
 export default function ProductDetail() {
@@ -30,8 +31,8 @@ export default function ProductDetail() {
     return (
       <section className="section">
         <div className="container-page text-center">
-          <p className="font-heading text-6xl font-bold text-brand-200">404</p>
-          <h1 className="mt-4 text-2xl font-bold text-slate-900">{t.shop.noResults}</h1>
+          <p className="font-heading text-6xl font-black text-brand-200">404</p>
+          <h1 className="mt-4 text-2xl font-black text-ink-900">{t.shop.noResults}</h1>
           <Link to="/boutique" className="btn-primary mt-6">
             {t.product.back}
           </Link>
@@ -56,67 +57,66 @@ export default function ProductDetail() {
     setTimeout(() => setAdded(false), 1800);
   };
 
+  const views = [
+    "scale(1)",
+    "scale(1.4) translate(8%, 6%)",
+    "scale(1.28) translate(-10%, -8%)",
+  ];
+
   return (
     <>
       {/* breadcrumb */}
-      <div className="border-b border-slate-200 bg-white">
-        <div className="container-page flex items-center gap-2 py-4 text-xs text-slate-400">
+      <div className="border-b border-ink-100 bg-white">
+        <div className="container-page flex flex-wrap items-center gap-2 py-4 text-xs text-ink-400">
           <Link to="/" className="hover:text-brand-700">{t.nav.home}</Link>
-          <span>/</span>
+          <span aria-hidden="true">/</span>
           <Link to="/boutique" className="hover:text-brand-700">{t.nav.shop}</Link>
           {category && (
             <>
-              <span>/</span>
+              <span aria-hidden="true">/</span>
               <Link to={`/boutique?cat=${category.id}`} className="hover:text-brand-700">
                 {category.name[lang]}
               </Link>
             </>
           )}
-          <span>/</span>
-          <span className="truncate font-bold text-slate-600">{product.name[lang]}</span>
+          <span aria-hidden="true">/</span>
+          <span className="truncate font-bold text-ink-700">{product.name[lang]}</span>
         </div>
       </div>
 
-      <section className="section bg-slate-50">
+      <section className="section bg-paper-2/40">
         <div className="container-page">
-          <div className="grid gap-10 lg:grid-cols-2">
+          <div className="grid gap-8 lg:grid-cols-[1fr_1fr]">
             {/* image + gallery */}
             <div>
-              <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-brand-950 shadow-lift">
-                <img
-                  src={product.image}
-                  alt={product.name[lang]}
-                  className="aspect-square w-full object-cover transition-transform duration-500"
-                  style={{
-                    transform:
-                      view === 0
-                        ? "scale(1)"
-                        : view === 1
-                        ? "scale(1.45) translate(8%, 6%)"
-                        : "scale(1.3) translate(-10%, -8%)",
-                  }}
-                />
-                <div className="absolute inset-x-0 bottom-0 h-1.5 bar-electric" aria-hidden="true" />
-                <div className="absolute top-4 start-4 flex flex-col gap-2">
-                {discount && (
-                  <span className="rounded-full bg-red-500 px-3 py-1.5 text-xs font-bold text-white shadow">
-                    -{discount}%
-                  </span>
-                )}
-                {product.badge === "new" && (
-                  <span className="rounded-full bg-electric-400 px-3 py-1.5 text-xs font-bold text-brand-950 shadow">
-                    {t.common.new}
-                  </span>
-                )}
-                  {product.badge === "top" && (
-                    <span className="rounded-full bg-brand-600 px-3 py-1.5 text-xs font-bold text-white shadow">
-                      {t.common.top}
-                    </span>
-                  )}
+              <div className="relative overflow-hidden rounded-3xl border border-ink-100 bg-white p-2 shadow-card">
+                <div className="relative overflow-hidden rounded-2xl bg-paper-2/60">
+                  <img
+                    src={product.image}
+                    alt={product.name[lang]}
+                    className="aspect-square w-full object-cover transition-transform duration-500"
+                    style={{ transform: views[view] }}
+                  />
+                  <div className="absolute start-4 top-4 flex flex-col gap-2">
+                    {discount && (
+                      <span className="rounded-full bg-electric-400 px-3 py-1.5 text-xs font-black text-white shadow-soft">
+                        -{discount}%
+                      </span>
+                    )}
+                    {product.badge === "new" && (
+                      <span className="rounded-full bg-brand-600 px-3 py-1.5 text-xs font-black text-white shadow-soft">
+                        {t.common.new}
+                      </span>
+                    )}
+                    {product.badge === "top" && (
+                      <span className="rounded-full bg-brand-700 px-3 py-1.5 text-xs font-black text-white shadow-soft">
+                        {t.common.top}
+                      </span>
+                    )}
+                  </div>
                 </div>
               </div>
 
-              {/* thumbnails */}
               <div className="mt-4 grid grid-cols-3 gap-3">
                 {[0, 1, 2].map((i) => (
                   <button
@@ -124,25 +124,16 @@ export default function ProductDetail() {
                     type="button"
                     onClick={() => setView(i)}
                     className={
-                      "relative overflow-hidden rounded-xl border-2 bg-brand-950 transition-all " +
-                      (view === i
-                        ? "border-brand-600 ring-2 ring-brand-200"
-                        : "border-slate-200 hover:border-brand-300")
+                      "relative overflow-hidden rounded-2xl border-2 bg-white p-1 transition-all " +
+                      (view === i ? "border-brand-500 shadow-soft" : "border-ink-100 hover:border-brand-200")
                     }
                     aria-label={t.product.share + " " + (i + 1)}
                   >
                     <img
                       src={product.image}
                       alt=""
-                      className="aspect-square w-full object-cover"
-                      style={{
-                        transform:
-                          i === 0
-                            ? "scale(1)"
-                            : i === 1
-                            ? "scale(1.45) translate(8%, 6%)"
-                            : "scale(1.3) translate(-10%, -8%)",
-                      }}
+                      className="aspect-square w-full rounded-xl object-cover"
+                      style={{ transform: views[i] }}
                     />
                   </button>
                 ))}
@@ -151,28 +142,26 @@ export default function ProductDetail() {
 
             {/* details */}
             <div>
-              <span className="text-xs font-bold uppercase tracking-wide text-brand-600">
+              <span className="text-[0.7rem] font-bold uppercase tracking-[0.18em] text-brand-500">
                 {product.brand}
               </span>
 
-              <h1 className="mt-2 text-2xl font-bold leading-tight text-slate-900 md:text-3xl">
+              <h1 className="mt-2 text-2xl font-black leading-tight text-ink-900 md:text-3xl">
                 {product.name[lang]}
               </h1>
 
               <div className="mt-3 flex flex-wrap items-center gap-3">
                 <Stars value={4.8} />
-                <span className="text-xs text-slate-400">{product.sku}</span>
+                <span className="text-xs text-ink-400">{product.sku}</span>
               </div>
 
               <div className="mt-6 flex flex-wrap items-end gap-3">
-                <span className="font-heading text-3xl font-bold text-brand-700">
+                <span className="font-heading text-3xl font-black text-brand-700">
                   {formatPrice(product.price)}
-                  <span className="ms-1.5 text-sm font-bold text-slate-400">
-                    {t.common.currency}
-                  </span>
+                  <span className="ms-1.5 text-sm font-bold text-ink-400">{t.common.currency}</span>
                 </span>
                 {product.oldPrice && (
-                  <span className="text-base text-slate-400 line-through">
+                  <span className="text-base text-ink-400 line-through">
                     {formatPrice(product.oldPrice)} {t.common.currency}
                   </span>
                 )}
@@ -182,17 +171,17 @@ export default function ProductDetail() {
                 <StockPill stock={product.stock} />
               </div>
 
-              <p className="mt-5 text-base leading-relaxed text-slate-600">
+              <p className="mt-5 text-base leading-relaxed text-ink-500">
                 {product.description[lang]}
               </p>
 
               {/* quantity + add */}
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <div className="inline-flex items-center rounded-xl border border-slate-200 bg-white">
+                <div className="inline-flex items-center overflow-hidden rounded-xl border border-ink-200 bg-white">
                   <button
                     type="button"
                     onClick={() => setQty((q) => Math.max(1, q - 1))}
-                    className="grid h-11 w-11 place-items-center text-lg font-bold text-slate-600 hover:bg-slate-100"
+                    className="grid h-12 w-11 place-items-center text-lg font-bold text-ink-600 hover:bg-brand-50"
                     aria-label="-"
                   >
                     −
@@ -205,13 +194,13 @@ export default function ProductDetail() {
                     onChange={(e) =>
                       setQty(Math.max(1, Math.min(product.stock || 1, Number(e.target.value) || 1)))
                     }
-                    className="w-14 border-x border-slate-200 py-2.5 text-center text-sm font-bold outline-none"
+                    className="w-14 border-x border-ink-100 py-2.5 text-center text-sm font-black outline-none"
                     aria-label={t.product.quantity}
                   />
                   <button
                     type="button"
                     onClick={() => setQty((q) => Math.min(product.stock || 99, q + 1))}
-                    className="grid h-11 w-11 place-items-center text-lg font-bold text-slate-600 hover:bg-slate-100"
+                    className="grid h-12 w-11 place-items-center text-lg font-bold text-ink-600 hover:bg-brand-50"
                     aria-label="+"
                   >
                     +
@@ -222,7 +211,7 @@ export default function ProductDetail() {
                   type="button"
                   onClick={handleAdd}
                   disabled={product.stock <= 0}
-                  className="btn-primary flex-1 min-w-[200px] disabled:cursor-not-allowed disabled:bg-slate-300"
+                  className="btn-primary h-12 flex-1 min-w-[200px] disabled:cursor-not-allowed disabled:bg-ink-200 disabled:text-ink-400 disabled:shadow-none"
                 >
                   {added ? (
                     <>
@@ -238,34 +227,45 @@ export default function ProductDetail() {
                 </button>
 
                 <a
-                  href={`tel:+${t.meta.phoneRaw.replace(/\s/g, "")}`}
-                  className="btn-ghost"
-                  title={t.common.call}
+                  href={`https://wa.me/${t.meta.phoneRaw.replace(/\s/g, "")}?text=${encodeURIComponent(product.name[lang])}`}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="grid h-12 w-12 place-items-center rounded-xl border border-ink-200 bg-white text-[#25D366] transition-colors hover:border-[#25D366] hover:bg-[#25D366]/10"
+                  aria-label={t.common.whatsapp}
+                  title={t.common.whatsapp}
                 >
-                  <IconPhone className="h-4 w-4" />
+                  <IconWhatsapp className="h-5 w-5" />
                 </a>
               </div>
 
               {/* assurances */}
               <ul className="m-0 mt-8 grid list-none gap-3 p-0 sm:grid-cols-2">
-                <li className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-600">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
-                    <IconTruck className="h-4 w-4" />
+                <li className="flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3.5 text-sm text-ink-600 shadow-soft">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
+                    <IconTruck className="h-5 w-5" />
                   </span>
                   {t.product.delivery}
                 </li>
-                <li className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-600">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
-                    <IconShield className="h-4 w-4" />
+                <li className="flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3.5 text-sm text-ink-600 shadow-soft">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
+                    <IconShield className="h-5 w-5" />
                   </span>
                   {t.product.warranty}
                 </li>
               </ul>
 
-              <div className="mt-6 flex flex-wrap gap-3">
+              <a
+                href={`tel:+${t.meta.phoneRaw.replace(/\s/g, "")}`}
+                className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-800"
+              >
+                <IconPhone className="h-4 w-4" />
+                {t.common.call}
+              </a>
+
+              <div className="mt-5">
                 <Link
                   to="/boutique"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-900"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-ink-500 hover:text-brand-700"
                 >
                   <Back className="h-4 w-4" />
                   {t.product.back}
@@ -275,57 +275,69 @@ export default function ProductDetail() {
           </div>
 
           {/* specs */}
-          <div className="card mt-12 p-6">
-            <h2 className="text-lg font-bold text-slate-900">{t.product.specs}</h2>
-            <dl className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              <div>
-                <dt className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                  {t.product.brand}
-                </dt>
-                <dd className="mt-1 text-sm font-bold text-slate-800">{product.brand}</dd>
-              </div>
-              <div>
-                <dt className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                  {t.product.sku}
-                </dt>
-                <dd className="mt-1 text-sm font-bold text-slate-800">{product.sku}</dd>
-              </div>
-              <div>
-                <dt className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                  {t.admin.formCategory}
-                </dt>
-                <dd className="mt-1 text-sm font-bold text-slate-800">
-                  {category ? category.name[lang] : "—"}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                  {t.product.availability}
-                </dt>
-                <dd className="mt-1 text-sm font-bold text-slate-800">
-                  {product.stock} {t.admin.stock}
-                </dd>
-              </div>
-            </dl>
+          <div className="mt-10 grid gap-5 lg:grid-cols-3">
+            <div className="card p-6 lg:col-span-2">
+              <h2 className="text-lg font-black text-ink-900">{t.product.specs}</h2>
+              <dl className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <div>
+                  <dt className="text-[0.68rem] font-bold uppercase tracking-wide text-ink-400">
+                    {t.product.brand}
+                  </dt>
+                  <dd className="mt-1 text-sm font-black text-ink-900">{product.brand}</dd>
+                </div>
+                <div>
+                  <dt className="text-[0.68rem] font-bold uppercase tracking-wide text-ink-400">
+                    {t.product.sku}
+                  </dt>
+                  <dd className="mt-1 text-sm font-black text-ink-900">{product.sku}</dd>
+                </div>
+                <div>
+                  <dt className="text-[0.68rem] font-bold uppercase tracking-wide text-ink-400">
+                    {t.admin.formCategory}
+                  </dt>
+                  <dd className="mt-1 text-sm font-black text-ink-900">
+                    {category ? category.name[lang] : "—"}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-[0.68rem] font-bold uppercase tracking-wide text-ink-400">
+                    {t.product.availability}
+                  </dt>
+                  <dd className="mt-1 text-sm font-black text-ink-900">
+                    {product.stock} {t.admin.stock}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div className="rounded-2xl bg-brand-700 p-6 text-white shadow-card">
+              <p className="text-[0.7rem] font-bold uppercase tracking-[0.2em] text-brand-200">
+                {t.contact.infoTitle}
+              </p>
+              <h3 className="mt-2 font-heading text-lg font-black text-white">{t.home.ctaTitle}</h3>
+              <p className="mt-2 text-sm text-brand-100/80">{t.home.ctaLead}</p>
+              <Link to="/contact" className="btn-white mt-4 w-full">
+                {t.home.ctaBtn}
+                <Arrow className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
 
           {/* related */}
           {related.length > 0 && (
             <div className="mt-14">
-              <div className="flex items-end justify-between gap-4">
-                <h2 className="text-xl font-bold text-slate-900 md:text-2xl">
-                  {t.product.related}
-                </h2>
+              <div className="flex flex-wrap items-end justify-between gap-4">
+                <h2 className="text-xl font-black text-ink-900 md:text-2xl">{t.product.related}</h2>
                 <Link
                   to={`/boutique?cat=${product.category}`}
-                  className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-900"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-800"
                 >
                   {t.home.viewAll}
                   <Arrow className="h-4 w-4" />
                 </Link>
               </div>
 
-              <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 {related.map((p) => (
                   <ProductCard key={p.id} product={p} />
                 ))}

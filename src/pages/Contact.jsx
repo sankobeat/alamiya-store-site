@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
 import { useStore } from "../store/StoreContext";
 import { store } from "../data/catalog";
@@ -50,31 +51,37 @@ export default function Contact() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-circuit">
-        <div className="glow-blue absolute -top-20 -start-20 h-56 w-56 rounded-full" aria-hidden="true" />
-        <div className="container-page relative py-14 md:py-16">
-          <p className="eyebrow text-brand-200">{t.nav.contact}</p>
-          <h1 className="mt-3 text-3xl font-bold text-white md:text-4xl">{t.contact.title}</h1>
-          <p className="mt-3 max-w-2xl text-base text-brand-100/80">{t.contact.lead}</p>
+      <section className="grain border-b border-ink-100">
+        <div className="container-page py-8 md:py-10">
+          <nav className="flex items-center gap-2 text-xs text-ink-400" aria-label="breadcrumb">
+            <Link to="/" className="hover:text-brand-700">{t.nav.home}</Link>
+            <span aria-hidden="true">/</span>
+            <span className="font-bold text-ink-700">{t.nav.contact}</span>
+          </nav>
+          <h1 className="mt-3 text-2xl font-black text-ink-900 md:text-4xl">{t.contact.title}</h1>
+          <p className="mt-2 max-w-2xl text-sm text-ink-500 md:text-base">{t.contact.lead}</p>
         </div>
       </section>
 
-      <section className="section bg-slate-50">
-        <div className="container-page grid gap-8 lg:grid-cols-[1.4fr_1fr]">
+      <section className="section bg-paper-2/40">
+        <div className="container-page grid gap-6 lg:grid-cols-[1.4fr_1fr]">
           {/* Form */}
-          <form onSubmit={submit} noValidate className="card p-7">
+          <form onSubmit={submit} noValidate className="card p-6 md:p-7">
             {sent && (
-              <div className="mb-6 flex items-start gap-3 rounded-xl border border-green-200 bg-green-50 p-4">
-                <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-green-600 text-white">
-                  <IconCheck className="h-3.5 w-3.5" />
+              <div className="mb-6 flex items-start gap-3 rounded-2xl border border-brand-200 bg-brand-50 p-4">
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-600 text-white">
+                  <IconCheck className="h-4 w-4" />
                 </span>
-                <p className="text-sm font-semibold text-green-800">{t.contact.success}</p>
+                <p className="text-sm font-semibold text-brand-800">{t.contact.success}</p>
               </div>
             )}
 
-            <div className="grid gap-5 sm:grid-cols-2">
+            <h2 className="text-lg font-black text-ink-900">{t.contact.title}</h2>
+            <p className="mt-1 text-sm text-ink-400">{t.contact.lead}</p>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-2">
               <div>
-                <label htmlFor="name" className="mb-1.5 block text-sm font-bold text-slate-700">
+                <label htmlFor="name" className="mb-1.5 block text-sm font-bold text-ink-700">
                   {t.contact.name}
                 </label>
                 <input
@@ -91,7 +98,7 @@ export default function Contact() {
               </div>
 
               <div>
-                <label htmlFor="phone" className="mb-1.5 block text-sm font-bold text-slate-700">
+                <label htmlFor="phone" className="mb-1.5 block text-sm font-bold text-ink-700">
                   {t.contact.phone}
                 </label>
                 <input
@@ -110,7 +117,7 @@ export default function Contact() {
             </div>
 
             <div className="mt-5">
-              <label htmlFor="subject" className="mb-1.5 block text-sm font-bold text-slate-700">
+              <label htmlFor="subject" className="mb-1.5 block text-sm font-bold text-ink-700">
                 {t.contact.subject}
               </label>
               <input
@@ -124,7 +131,7 @@ export default function Contact() {
             </div>
 
             <div className="mt-5">
-              <label htmlFor="message" className="mb-1.5 block text-sm font-bold text-slate-700">
+              <label htmlFor="message" className="mb-1.5 block text-sm font-bold text-ink-700">
                 {t.contact.message}
               </label>
               <textarea
@@ -149,44 +156,54 @@ export default function Contact() {
           {/* Info */}
           <aside className="space-y-5">
             <div className="card p-6">
-              <h2 className="text-lg font-bold text-slate-900">{t.contact.infoTitle}</h2>
+              <h2 className="text-lg font-black text-ink-900">{t.contact.infoTitle}</h2>
               <ul className="m-0 mt-5 list-none space-y-4 p-0">
-                <li className="flex items-start gap-3 text-sm text-slate-600">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
+                <li className="flex items-start gap-3 text-sm text-ink-600">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
                     <IconPin className="h-4 w-4" />
                   </span>
-                  <span>{t.meta.address}</span>
+                  <span className="pt-2">{t.meta.address}</span>
                 </li>
-                <li className="flex items-start gap-3 text-sm text-slate-600">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
+                <li className="flex items-start gap-3 text-sm text-ink-600">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
                     <IconPhone className="h-4 w-4" />
                   </span>
                   <a
                     href={`tel:+${t.meta.phoneRaw.replace(/\s/g, "")}`}
-                    className="font-bold hover:text-brand-700"
+                    className="pt-2 font-bold hover:text-brand-700"
                     dir="ltr"
                   >
                     {t.meta.phone}
                   </a>
                 </li>
-                <li className="flex items-start gap-3 text-sm text-slate-600">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
+                <li className="flex items-start gap-3 text-sm text-ink-600">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
                     <IconClock className="h-4 w-4" />
                   </span>
-                  <span>{t.contact.hoursValue}</span>
+                  <span className="pt-2">{t.contact.hoursValue}</span>
                 </li>
               </ul>
+
+              <a
+                href={`https://wa.me/${t.meta.phoneRaw.replace(/\s/g, "")}`}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="btn-accent mt-5 w-full"
+              >
+                <IconWhatsapp className="h-4 w-4" />
+                {t.common.whatsapp}
+              </a>
             </div>
 
             <div className="card p-6">
-              <h2 className="text-sm font-bold text-slate-900">{t.contact.socialLabel}</h2>
+              <h2 className="text-sm font-black text-ink-900">{t.contact.socialLabel}</h2>
               <div className="mt-4 flex gap-2">
                 <a
                   href={store.facebook}
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label="Facebook"
-                  className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-500 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                  className="grid h-10 w-10 place-items-center rounded-xl border border-ink-200 text-ink-500 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
                 >
                   <IconFacebook className="h-5 w-5" />
                 </a>
@@ -195,7 +212,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label="Instagram"
-                  className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-500 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                  className="grid h-10 w-10 place-items-center rounded-xl border border-ink-200 text-ink-500 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
                 >
                   <IconInstagram className="h-5 w-5" />
                 </a>
@@ -204,7 +221,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label="WhatsApp"
-                  className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-500 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                  className="grid h-10 w-10 place-items-center rounded-xl border border-ink-200 text-ink-500 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
                 >
                   <IconWhatsapp className="h-5 w-5" />
                 </a>
